@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | D01 | Port of Savannah Cargo Operations B-Roll (Jerry Glaser / US CBP, DVIDS 891556) | https://www.dvidshub.net/video/891556/b-roll-port-savannah-cargo-operations ([file](https://d34w7g4gy10iej.cloudfront.net/video/2307/DOD_109788761/DOD_109788761.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B1, B6 |
 | D02 | Long Beach Sea Port B-Roll (DVIDS 822441) | https://www.dvidshub.net/video/822441/b-roll-long-beach-sea-port ([file](https://d34w7g4gy10iej.cloudfront.net/video/2111/DOD_108693783/DOD_108693783.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B4 |
-| D03 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/666810/afcyber-b-roll-package ([file](https://d34w7g4gy10iej.cloudfront.net/video/1903/DOD_106559130/DOD_106559130-1024x576-1769k.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B8 |
+| D03 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/1003567/fort-gordon-b-roll-package-2026 ([file](https://d34w7g4gy10iej.cloudfront.net/video/2604/DOD_111648787/DOD_111648787.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B8 |
 | J01 | DOJ Official Indictment Press Footage (`justice.gov`) | https://www.fbi.gov/video-repository/b-roll_la-jcode_110222.mp4/view | Public Domain (US Federal, DOJ) | B9 |
 | V01 | Industrial Power Plant Pipes & Chimneys (Pexels 35596447) | https://www.dvidshub.net/video/861178/red-hill-bulk-fuel-storage-facility-b-roll ([file](https://d34w7g4gy10iej.cloudfront.net/video/2210/DOD_109275292/DOD_109275292.mp4)) | Pexels License (Free commercial use) | B13 |
 

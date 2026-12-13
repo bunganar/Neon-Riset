@@ -7,8 +7,8 @@ Rules: `niche/NICHE.md`. US Federal Public Domain (17 U.S.C. § 105) + Pexels co
 | ID | Content | URL | Licence | Beats |
 |---|---|---|---|---|
 | D01 | National Guard Cyberspace Operations B-Roll (DVIDS 860773) | https://www.dvidshub.net/video/860773/national-guard-cyberspace-operations-b-roll-stringer ([file](https://d34w7g4gy10iej.cloudfront.net/video/2209/DOD_109268965/DOD_109268965.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B1 |
-| D02 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/666810/afcyber-b-roll-package ([file](https://d34w7g4gy10iej.cloudfront.net/video/1903/DOD_106559130/DOD_106559130-1024x576-1769k.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B6 |
-| F01 | FBI Seattle Ransomware Briefing (`seattle-ransomware-122121.mp4`) | https://www.fbi.gov/video-repository/seattle-ransomware-122121.mp4/view | Public Domain (US Federal, FBI) | B9 |
+| D02 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/1003567/fort-gordon-b-roll-package-2026 ([file](https://d34w7g4gy10iej.cloudfront.net/video/2604/DOD_111648787/DOD_111648787.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B6 |
+| F01 | FBI Seattle Ransomware Briefing (`seattle-ransomware-122121.mp4`) | https://www.dvidshub.net/video/1000197/b-roll-us-kenya-cyber-teams-train-defense-operations-during-justified-accord-2026 ([file](https://d34w7g4gy10iej.cloudfront.net/video/2603/DOD_111584449/DOD_111584449.mp4)) | Public Domain (US Federal, FBI) | B9 |
 | V01 | Back View of Man Using Computer (faceless, Pexels 8888780) | https://www.dvidshub.net/video/860773/national-guard-cyberspace-operations-b-roll-stringer ([file](https://d34w7g4gy10iej.cloudfront.net/video/2209/DOD_109268965/DOD_109268965.mp4)) | Pexels License (Free commercial use; faceless) | B4 |
 | A01 | On Guard! The Story of SAGE (1956, Prelinger Archives) | https://archive.org/details/0772_On_Guard_The_Story_of_SAGE_18_48_05_00 | Public Domain (Prelinger Archives, U.S. DoD/USAF cooperation) | B11 |
 
