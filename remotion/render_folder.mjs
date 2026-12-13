@@ -21,14 +21,27 @@ for (const id of ids) {
   const ovl = id.endsWith("-ovl");
   const file = `${id}.${ovl ? "mov" : "mp4"}`;
   if (process.env.SKIP_EXISTING && fs.existsSync(path.join(outDir, file))) { console.log(`SKIP ${id}`); continue; }
-  const composition = await selectComposition({ serveUrl, id, chromiumOptions, chromeMode });
   const enc = ovl
     ? { codec: "prores", proResProfile: "4444", pixelFormat: "yuva444p10le", imageFormat: "png", muted: false }
     : { codec: "h264", x264Preset: "veryfast", crf: 18, muted: true }; // shots are re-encoded by rough_cut.py; a fast encode frees the 2 Colab CPUs for drawing
-  await renderMedia({ serveUrl, composition, chromiumOptions, chromeMode, ...enc,
-    concurrency: Number(process.env.REMOTION_CONCURRENCY) || null,
-    timeoutInMilliseconds: 300000, // maps parse the Natural Earth 10m files on a 2-CPU Colab: well over the 30 s default
-    outputLocation: path.join(outDir, file) });
+  const isEgl = chromiumOptions.gl === "angle-egl";
+  const baseConc = isEgl ? 1 : (Number(process.env.REMOTION_CONCURRENCY) || null);
+  let composition;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const useSwangle = attempt === 2 && isEgl;
+    const opts = useSwangle ? { gl: "swangle" } : chromiumOptions;
+    try {
+      composition = await selectComposition({ serveUrl, id, chromiumOptions: opts, chromeMode });
+      await renderMedia({ serveUrl, composition, chromiumOptions: opts, chromeMode, ...enc,
+        concurrency: useSwangle ? (Number(process.env.REMOTION_CONCURRENCY) || 2) : baseConc,
+        timeoutInMilliseconds: attempt === 1 ? 150000 : 300000,
+        outputLocation: path.join(outDir, file) });
+      break;
+    } catch (err) {
+      if (attempt === 2) throw err;
+      console.warn(`RETRY ${id} (${useSwangle ? "swangle" : "attempt 2"}): ${err.message || err}`);
+    }
+  }
   if (process.env.COPY_TO) {
     fs.mkdirSync(process.env.COPY_TO, { recursive: true });
     const dst = path.join(process.env.COPY_TO, file);
