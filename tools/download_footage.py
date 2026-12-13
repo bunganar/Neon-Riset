@@ -107,9 +107,22 @@ def main():
                                 "-c", "copy", str(tmp)], check=True)
             else:
                 tmp = dest_dir / (fid + ext + ".part")
-                with get(src) as r, open(tmp, "wb") as f:
-                    while chunk := r.read(1 << 20):
-                        f.write(chunk)
+                for attempt in range(3):
+                    try:
+                        with get(src) as r, open(tmp, "wb") as f:
+                            expected = int(r.headers.get("Content-Length") or 0)
+                            written = 0
+                            while chunk := r.read(1 << 20):
+                                f.write(chunk)
+                                written += len(chunk)
+                        if expected and written < expected:
+                            raise RuntimeError(f"truncated download ({written}/{expected} bytes)")
+                        break
+                    except Exception:
+                        if tmp.exists():
+                            tmp.unlink()
+                        if attempt == 2:
+                            raise
             tmp.rename(dest_dir / (fid + ext))
             got += 1
             print(f"ok    {fid}  {dest_dir.name}/{fid}{ext}")
