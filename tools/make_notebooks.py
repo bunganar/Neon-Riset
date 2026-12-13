@@ -2,14 +2,12 @@
 import json
 from pathlib import Path
 
-COMMON = r'''import os, sys, re, subprocess, json, time, traceback, datetime, platform, shutil, zipfile
+COMMON = r'''ROOT = "/content/drive/MyDrive/Neon Riset"
+import os, sys, re, subprocess, json, time, traceback, datetime, platform, shutil, zipfile
 from pathlib import Path
 from google.colab import drive
 drive.mount("/content/drive")
-_CANDS = [Path("/content/drive/MyDrive/Neon Riset"), Path("/content/drive/MyDrive/neon riset")]
-R = next((p for p in _CANDS if (p / "code/code.zip").exists()), _CANDS[0])
-ROOT = str(R)
-LOGS = R / "logs"; CACHE = R / "_cache"; LOGS.mkdir(parents=True, exist_ok=True)
+R = Path(ROOT); LOGS = R / "logs"; CACHE = R / "_cache"; LOGS.mkdir(parents=True, exist_ok=True)
 WORK = Path("/content/work")                    # local disk: code snapshot (code.zip) + copies of the inputs
 NCPU = os.cpu_count() or 2
 CUR = {"ep": "-"}                               # episode being worked on, for the error log
