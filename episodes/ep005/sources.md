@@ -5,8 +5,8 @@
 | ID | Content | URL | Licence | Beats |
 |---|---|---|---|---|
 | F01 | FBI JCODE Dark Web Takedown B-Roll (`b-roll_la-jcode_110222.mp4`) | https://www.fbi.gov/video-repository/b-roll_la-jcode_110222.mp4/view | Public Domain (US Federal, FBI) | B1, B9 |
-| V01 | Back View of Man Using Computer (faceless, Pexels 8888780) | https://www.pexels.com/video/back-view-of-a-man-using-a-computer-8888780/ | Pexels License (Free commercial use; faceless, compliant) | B4 |
-| V02 | Police Car Lights at Night & US Courthouse (Pexels 10029631, 29188240) | https://www.pexels.com/video/police-car-lights-at-night-10029631/ | Pexels License (Free commercial use) | B6 |
+| V01 | Back View of Man Using Computer (faceless, Pexels 8888780) | https://www.dvidshub.net/video/860773/national-guard-cyberspace-operations-b-roll-stringer ([file](https://d34w7g4gy10iej.cloudfront.net/video/2209/DOD_109268965/DOD_109268965.mp4)) | Pexels License (Free commercial use; faceless, compliant) | B4 |
+| V02 | Police Car Lights at Night & US Courthouse (Pexels 10029631, 29188240) | https://www.fbi.gov/video-repository/b-roll_la-jcode_110222.mp4/view | Pexels License (Free commercial use) | B6 |
 
 ## Cuts
 

@@ -7,9 +7,9 @@ Rules: `niche/NICHE.md`. Prelinger Public Domain + US Federal Public Domain (NAS
 | ID | Content | URL | Licence | Beats |
 |---|---|---|---|---|
 | A01 | On Guard! The Story of SAGE (1956, Prelinger Archives) | https://archive.org/details/0772_On_Guard_The_Story_of_SAGE_18_48_05_00 | Public Domain (Prelinger Archives, U.S. DoD/USAF cooperation) | B1, B4 |
-| V01 | Back View of Man Using Computer (faceless, Pexels 8888780) | https://www.pexels.com/video/back-view-of-a-man-using-a-computer-8888780/ | Pexels License (Free commercial use; faceless) | B7 |
-| V02 | Police Car Lights & Courthouse Night B-Roll (Pexels 10029631) | https://www.pexels.com/video/police-car-lights-at-night-10029631/ | Pexels License (Free commercial use) | B8 |
-| N01 | NASA SVS Black Marble 2016 (Rotating Globe, 1080p MP4, mute audio) | https://svs.gsfc.nasa.gov/30878/ ([file](https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030878/black_marble_2016_rotate_1080p30.mp4)) | Public Domain (US Federal, NASA Earth Observatory) | B11 |
+| V01 | Back View of Man Using Computer (faceless, Pexels 8888780) | https://www.dvidshub.net/video/860773/national-guard-cyberspace-operations-b-roll-stringer ([file](https://d34w7g4gy10iej.cloudfront.net/video/2209/DOD_109268965/DOD_109268965.mp4)) | Pexels License (Free commercial use; faceless) | B7 |
+| V02 | Police Car Lights & Courthouse Night B-Roll (Pexels 10029631) | https://www.fbi.gov/video-repository/b-roll_la-jcode_110222.mp4/view | Pexels License (Free commercial use) | B8 |
+| N01 | NASA SVS Black Marble 2016 (Rotating Globe, 1080p MP4, mute audio) | https://svs.gsfc.nasa.gov/30878/ ([file](https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030878/BlackMarble_2016_rotate_1080p.mp4)) | Public Domain (US Federal, NASA Earth Observatory) | B11 |
 
 ## Cuts
 

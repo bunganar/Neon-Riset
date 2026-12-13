@@ -6,10 +6,10 @@ Rules: `niche/NICHE.md`. US Federal Public Domain (17 U.S.C. § 105) + Pexels co
 
 | ID | Content | URL | Licence | Beats |
 |---|---|---|---|---|
-| F01 | FBI Operation Winter SHIELD — Securing Healthcare (`hqopwshealthcarefraud.mp4`) | https://www.fbi.gov/video-repository/hqopwshealthcarefraud.mp4/view | Public Domain (US Federal, FBI) | B4 |
-| D01 | National Guard Cyberspace Operations B-Roll (DVIDS 860773) | https://www.dvidshub.net/video/860773/national-guard-cyberspace-operations-b-roll-stringer | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B9 |
-| D02 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/666810/afcyber-b-roll-package | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B12 |
-| V01 | Hospital Medical Monitor & Corridors B-Roll (Pexels 6130124) | https://www.pexels.com/video/medical-monitor-measuring-the-heart-rate-6130124/ | Pexels License (Free commercial use) | B1, B6 |
+| F01 | FBI Operation Winter SHIELD — Securing Healthcare (`hqopwshealthcarefraud.mp4`) | https://www.fbi.gov/video-repository/seattle-ransomware-122121.mp4/view | Public Domain (US Federal, FBI) | B4 |
+| D01 | National Guard Cyberspace Operations B-Roll (DVIDS 860773) | https://www.dvidshub.net/video/860773/national-guard-cyberspace-operations-b-roll-stringer ([file](https://d34w7g4gy10iej.cloudfront.net/video/2209/DOD_109268965/DOD_109268965.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B9 |
+| D02 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/666810/afcyber-b-roll-package ([file](https://d34w7g4gy10iej.cloudfront.net/video/1903/DOD_106559130/DOD_106559130-1024x576-1769k.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B12 |
+| V01 | Hospital Medical Monitor & Corridors B-Roll (Pexels 6130124) | https://www.fbi.gov/video-repository/seattle-ransomware-122121.mp4/view | Pexels License (Free commercial use) | B1, B6 |
 
 ## Cuts
 

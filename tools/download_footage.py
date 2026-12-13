@@ -41,6 +41,14 @@ def resolve(url):
         if title.lower().endswith((".webm", ".ogv", ".ogg", ".mp4")):  # video: the original file, not a still thumbnail
             return info["url"]
         return info.get("thumburl") or info["url"]
+    m = re.search(r"fbi\.gov/video-repository/([^/?#]+\.mp4)", url)
+    if m:
+        return f"https://www.fbi.gov/video-repository/{m.group(1)}/@@download/file"
+    if "dvidshub.net/video/" in url:
+        html = get(url).read().decode("utf-8", "ignore")
+        mp4s = re.findall(r"https?://[^\"'\s<>]+?\.mp4", html)
+        if mp4s:
+            return mp4s[0]
     m = re.search(r"pexels\.com/video/[^/]*?-(\d+)/?$", url)
     if m:
         html = get(url).read().decode("utf-8", "ignore")
@@ -91,7 +99,7 @@ def main():
             continue
         try:
             src = resolve(url)
-            ext = Path(urllib.parse.urlparse(src).path).suffix.lower() or ".bin"
+            ext = Path(urllib.parse.urlparse(src).path).suffix.lower() or (".mp4" if ".mp4/" in src else ".bin")
             if ext == ".m3u8":  # HLS only (old DVIDS items): ffmpeg joins the segments into one mp4, no re-encode
                 ext = ".mp4"
                 tmp = dest_dir / (fid + ".part.mp4")

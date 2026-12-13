@@ -4,10 +4,10 @@
 
 | ID | Content | URL | Licence | Beats |
 |---|---|---|---|---|
-| N01 | NASA SVS Black Marble 2016 (Rotating Globe, mute audio) | https://svs.gsfc.nasa.gov/30878/ ([file](https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030878/black_marble_2016_rotate_1080p30.mp4)) | Public Domain (US Federal, NASA) | B4 |
+| N01 | NASA SVS Black Marble 2016 (Rotating Globe, mute audio) | https://svs.gsfc.nasa.gov/30878/ ([file](https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030878/BlackMarble_2016_rotate_1080p.mp4)) | Public Domain (US Federal, NASA) | B4 |
 | A01 | National Archives FedFlix Film No. 7188 (Internet Archive) | https://archive.org/details/gov.archives.li.255.s.7188 | Public Domain / CC0 (NARA FedFlix) | B6 |
 | F01 | FBI JCODE Dark Web Takedown B-Roll (`b-roll_la-jcode_110222.mp4`) | https://www.fbi.gov/video-repository/b-roll_la-jcode_110222.mp4/view | Public Domain (US Federal, FBI) | B11 |
-| V01 | Industrial Power Plant Pipes & Chimneys (Pexels 35596447, 35623508) | https://www.pexels.com/video/industrial-power-plant-pipes-and-chimneys-35596447/ | Pexels License (Free commercial use) | B1, B8 |
+| V01 | Industrial Power Plant Pipes & Chimneys (Pexels 35596447, 35623508) | https://www.dvidshub.net/video/861178/red-hill-bulk-fuel-storage-facility-b-roll ([file](https://d34w7g4gy10iej.cloudfront.net/video/2210/DOD_109275292/DOD_109275292.mp4)) | Pexels License (Free commercial use) | B1, B8 |
 
 ## Cuts
 

@@ -6,11 +6,11 @@ Rules: `niche/NICHE.md`. US Federal Public Domain (17 U.S.C. § 105) + Pexels co
 
 | ID | Content | URL | Licence | Beats |
 |---|---|---|---|---|
-| D01 | Red Hill Bulk Fuel Storage Facility B-Roll (DVIDS 861178) | https://www.dvidshub.net/video/861178/red-hill-bulk-fuel-storage-facility-b-roll | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B1, B8 |
-| D02 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/666810/afcyber-b-roll-package | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B6, B12 |
-| D03 | Port of Savannah Cargo Operations B-Roll (DVIDS 891556) | https://www.dvidshub.net/video/891556/b-roll-port-savannah-cargo-operations | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B17 |
+| D01 | Red Hill Bulk Fuel Storage Facility B-Roll (DVIDS 861178) | https://www.dvidshub.net/video/861178/red-hill-bulk-fuel-storage-facility-b-roll ([file](https://d34w7g4gy10iej.cloudfront.net/video/2210/DOD_109275292/DOD_109275292.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B1, B8 |
+| D02 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/666810/afcyber-b-roll-package ([file](https://d34w7g4gy10iej.cloudfront.net/video/1903/DOD_106559130/DOD_106559130-1024x576-1769k.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B6, B12 |
+| D03 | Port of Savannah Cargo Operations B-Roll (DVIDS 891556) | https://www.dvidshub.net/video/891556/b-roll-port-savannah-cargo-operations ([file](https://d34w7g4gy10iej.cloudfront.net/video/2307/DOD_109788761/DOD_109788761.mp4)) | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B17 |
 | F01 | FBI Seattle Ransomware Briefing (`seattle-ransomware-122121.mp4`) | https://www.fbi.gov/video-repository/seattle-ransomware-122121.mp4/view | Public Domain (US Federal, FBI) | B13 |
-| V01 | Oil Refinery & Night Gas Station B-Roll (Pexels 10386901, 35823379, 37609161) | https://www.pexels.com/video/drone-footage-of-an-oil-refinery-10386901/ | Pexels License (Free commercial use) | B4, B10 |
+| V01 | Oil Refinery & Night Gas Station B-Roll (Pexels 10386901, 35823379, 37609161) | https://www.dvidshub.net/video/861178/red-hill-bulk-fuel-storage-facility-b-roll ([file](https://d34w7g4gy10iej.cloudfront.net/video/2210/DOD_109275292/DOD_109275292.mp4)) | Pexels License (Free commercial use) | B4, B10 |
 
 ## Cuts
 
