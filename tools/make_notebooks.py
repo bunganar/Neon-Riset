@@ -178,6 +178,9 @@ EPISODE = ""       # one episode only, e.g. "ep001" (needed for REVISI); empty =
 REVISI = []        # with EPISODE: e.g. ["01:20", "03:05"]
 RUN_FOOTAGE = True
 GL = "auto"        # "auto": angle-egl on a T4 runtime (2-6x faster, measured 2026-12-12), swangle on CPU
+USE_BLENDER = True       # True: render all 3D Cyber3D scenes photorealistically in Blender 4.2 Cycles GPU (OptiX/CUDA)
+BLENDER_SAMPLES = 12     # Cycles GPU denoised samples per frame (12 = fast + clean on T4)
+BLENDER_FPS_STEP = 2     # 2 = render 15fps native -> 30fps (2x faster smooth camera drift); 1 = full 30fps
 """
 
 B_START = "# 2. Drive, code, queue, Node 20 + Remotion + Chrome\nNOTEBOOK = \"B_cpu_video\"\n" + COMMON + r'''
@@ -245,11 +248,27 @@ if QUEUE:
                                check=True)
                 Path(f"{c}.part").rename(c)
             shutil.copy2(c, ne_dir / c.name)
+        BLENDER_BIN = "blender"
+        if USE_BLENDER:
+            bl_dir = Path("/content/blender")
+            bl_tar = R / "_cache/blender/blender-4.2.5-linux-x64.tar.xz"
+            if not (bl_dir / "blender").exists():
+                bl_tar.parent.mkdir(parents=True, exist_ok=True)
+                if not bl_tar.exists():
+                    sh("blender download", ["curl", "-fsSL", "-o", str(bl_tar) + ".part",
+                                            "https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz"])
+                    Path(str(bl_tar) + ".part").rename(bl_tar)
+                shutil.rmtree(bl_dir, ignore_errors=True); bl_dir.mkdir(parents=True)
+                sh("blender extract", ["tar", "-xf", str(bl_tar), "--strip-components=1", "-C", str(bl_dir)])
+            BLENDER_BIN = str(bl_dir / "blender")
+            subprocess.run([sys.executable, "-c", "import PIL"], check=False).returncode and subprocess.run(
+                [sys.executable, "-m", "pip", "install", "-q", "pillow"], check=True)
+            print("Blender ready:", subprocess.run([BLENDER_BIN, "--version"], capture_output=True, text=True).stdout.splitlines()[0])
     except SystemExit: raise
     except Exception: fail("setup", traceback.format_exc())
 '''
 
-B_LOOP = r'''# 3. Every episode in the queue: footage -> 2D/3D shots -> 1-minute chunks -> final (-14 LUFS) -> QC -> .srt + upload/
+B_LOOP = r'''# 3. Every episode in the queue: footage -> Blender 3D -> Remotion 2D -> 1-minute chunks -> final (-14 LUFS) -> QC -> .srt + upload/
 for ep in QUEUE:
     CUR["ep"] = ep; REVISI = REV.get(ep) or []
     EPD = R / "episodes" / ep; WEP = WORK / "episodes" / ep
@@ -272,6 +291,12 @@ for ep in QUEUE:
             # sound effects for "-ovl" overlays (SubscribeBanner click), Drive library/sfx -> remotion/public/sfx
             if (R / "library" / "sfx").exists():
                 shutil.copytree(R / "library" / "sfx", WORK / "remotion" / "public" / "sfx", dirs_exist_ok=True)
+            # Blender 4.2 Cycles GPU 3D shots (copied to Drive immediately; Remotion skips them via SKIP_EXISTING=1)
+            if USE_BLENDER:
+                sh("blender 3d", [sys.executable, "-I", "tools/blender/render_episode_3d.py", ep, str(WEP / "renders/remotion")],
+                   cwd=WORK, env={"BLENDER_BIN": BLENDER_BIN, "BLENDER_SAMPLES": str(BLENDER_SAMPLES),
+                                  "BLENDER_FPS_STEP": str(BLENDER_FPS_STEP), "SKIP_EXISTING": "1",
+                                  "COPY_TO": str(EPD / "renders/remotion")})
             # Remotion shots: each finished shot goes to Drive at once (COPY_TO), so a rerun skips it
             sh("remotion", ["node", "render_folder.mjs", f"{ep}-", str(WEP / "renders/remotion")], cwd=WORK / "remotion",
                env={"REMOTION_GL": GL, "REMOTION_CHROME_MODE": "chrome-for-testing" if GL == "angle-egl" else "headless-shell", "SKIP_EXISTING": "1", "REMOTION_CONCURRENCY": str(NCPU),
