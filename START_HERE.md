@@ -188,6 +188,10 @@ folder `TheLastShift`). Never use the "Zandy Tampan" Drive account for this proj
 | Two Drive connectors attached | Owner's second account | Use only "Google Drive" (folder `TheLastShift`), never the "Zandy Tampan" one |
 | Whisper `CHECK` lines in `vo/check.md` | Mostly number formatting or homophones (Landes/Landis) | Listen only to real mispronunciations (e.g. ep004 #35 "Des Plaines" heard as "Day Plains"); fix spelling in `tts.txt`, then `TTS_ONLY = [n]` with `EPISODE` |
 | Colab disables **Run all** ("shared for writing with more than one user") | Notebook or its parent folder inherited write access from another Google account (e.g. `timsedekah99@gmail.com`) | Keep notebooks ONLY in a 100% private single-owner folder (`My Drive/Neon Riset/notebooks`, ID `1hWuHvJ6FIJSdHsewXV50ZC65liqakexV`, owner `imbroanas@gmail.com`, zero other editors) and upload fresh copies owned by `imbroanas@gmail.com` |
+| `footage download` fails (`unknown URL type`, `403`, `404`) | `sources.md` had HTML page URLs (DVIDS/FBI/DOJ), Pexels 403 pages, or wrong NASA SVS filename | `download_footage.py` resolves `fbi.gov/video-repository/*.mp4/view` (`@@download/file`) and `dvidshub.net`; all `ep001`–`ep010` `sources.md` use verified HTTP 200 direct PD MP4s (DVIDS CloudFront, NASA `BlackMarble_2016_rotate_1080p.mp4`, FBI, Archive.org) |
+| `footage prep` fails (`moov atom not found`) | Mid-download connection drop saved truncated `.mp4` (e.g. `F01.mp4` 929 KB of 19.2 MB) | `download_footage.py` checks `Content-Length` and retries up to 3x before renaming `.part` to final `.mp4` |
+| `remotion` hangs on T4 (`TimeoutError: 303000ms exceeded`) | Two parallel WebGL Chrome tabs (`REMOTION_CONCURRENCY=2`) deadlocked NVIDIA EGL (`angle-egl`) | `remotion/render_folder.mjs` pins `concurrency = 1` for `angle-egl` + auto-retries once with `swangle` fallback |
+| `video` (`rough_cut.py`) fails (`KeyError: 'file'`) | `edit/music.json` used `"track": "M01"` instead of `"file": "music/M01.mp3"` | `rough_cut.py` accepts both `"file"` and `"track"`; normalized `ep001`–`ep010` `edit/music.json` to `{"from", "file", "db"}` |
 
 ---
 
