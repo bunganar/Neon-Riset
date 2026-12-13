@@ -1,0 +1,89 @@
+{
+ "B1": {
+  "v": [
+   "D01a"
+  ],
+  "text": [
+   "date",
+   "JUNE 27, 2017"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep003-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep003-b3.mp4"
+  ],
+  "ovl": [
+   "renders/remotion/ep003-subscribe-ovl.mov",
+   0.5
+  ]
+ },
+ "B4": {
+  "v": [
+   "D02a"
+  ],
+  "text": [
+   "lower",
+   "Supply-Chain Entry",
+   "M.E.Doc Update"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep003-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "D01b"
+  ],
+  "text": [
+   "lower",
+   "A.P. Moller-Maersk",
+   "$250–300M Loss"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep003-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "D03a"
+  ]
+ },
+ "B9": {
+  "v": [
+   "J01a"
+  ],
+  "text": [
+   "date",
+   "OCTOBER 19, 2020 · DOJ INDICTMENT"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep003-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep003-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "r:renders/remotion/ep003-b12.mp4"
+  ]
+ },
+ "B13": {
+  "v": [
+   "V01a"
+  ]
+ }
+}

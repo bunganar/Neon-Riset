@@ -1,0 +1,204 @@
+{
+ "B1": {
+  "v": [
+   "N02a"
+  ],
+  "ovl": [
+   "renders/remotion/ep012-b1-ovl.mov",
+   0.2
+  ]
+ },
+ "B2": {
+  "v": [
+   "N01b"
+  ]
+ },
+ "B3": {
+  "v": [
+   "F01a"
+  ]
+ },
+ "B4": {
+  "v": [
+   "F01j"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep012-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "r:renders/remotion/ep012-b6.mp4"
+  ]
+ },
+ "B7": {
+  "v": [
+   "F01e"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep012-b8.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "F01h"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep012-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "F01n"
+  ]
+ },
+ "B12": {
+  "v": [
+   "r:renders/remotion/ep012-b12.mp4"
+  ]
+ },
+ "B13": {
+  "v": [
+   "F01g"
+  ]
+ },
+ "B14": {
+  "v": [
+   "r:renders/remotion/ep012-b14.mp4"
+  ]
+ },
+ "B15": {
+  "v": [
+   "F01i"
+  ]
+ },
+ "B16": {
+  "v": [
+   "r:renders/remotion/ep012-b16.mp4"
+  ]
+ },
+ "B17": {
+  "v": [
+   "F01c"
+  ]
+ },
+ "B18": {
+  "v": [
+   "F01b"
+  ],
+  "text": [
+   "date",
+   "1 August 2007"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep012-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep012-b20.mp4"
+  ]
+ },
+ "B21": {
+  "v": [
+   "F01l"
+  ]
+ },
+ "B22": {
+  "v": [
+   "F01o"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep012-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "N01d"
+  ]
+ },
+ "B25": {
+  "v": [
+   "N02c"
+  ]
+ },
+ "B26": {
+  "v": [
+   "r:renders/remotion/ep012-b26.mp4"
+  ]
+ },
+ "B27": {
+  "v": [
+   "F01k"
+  ]
+ },
+ "B28": {
+  "v": [
+   "r:renders/remotion/ep012-b28.mp4"
+  ]
+ },
+ "B29": {
+  "v": [
+   "r:renders/remotion/ep012-b29.mp4"
+  ]
+ },
+ "B30": {
+  "v": [
+   "F01m"
+  ]
+ },
+ "B31": {
+  "v": [
+   "r:renders/remotion/ep012-b31.mp4"
+  ]
+ },
+ "B32": {
+  "v": [
+   "F01d"
+  ]
+ },
+ "B33": {
+  "v": [
+   "r:renders/remotion/ep012-b33.mp4"
+  ]
+ },
+ "B34": {
+  "v": [
+   "N02b"
+  ]
+ },
+ "B35": {
+  "v": [
+   "r:renders/remotion/ep012-b35.mp4"
+  ]
+ },
+ "B36": {
+  "v": [
+   "F01f"
+  ],
+  "ovl": [
+   "renders/remotion/ep012-subscribe-ovl.mov",
+   1.5
+  ]
+ },
+ "B37": {
+  "v": [
+   "r:renders/remotion/ep012-b37.mp4"
+  ]
+ },
+ "B38": {
+  "v": [
+   "N01c"
+  ]
+ }
+}

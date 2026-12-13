@@ -1,0 +1,27 @@
+[
+ {
+  "from": "B1",
+  "file": "music/M01.mp3",
+  "db": -11
+ },
+ {
+  "from": "B7",
+  "file": "music/M02.mp3",
+  "db": -11
+ },
+ {
+  "from": "B15",
+  "file": "music/M03.mp3",
+  "db": -11
+ },
+ {
+  "from": "B27",
+  "file": "music/M04.mp3",
+  "db": -11
+ },
+ {
+  "from": "B40",
+  "file": "music/M05.mp3",
+  "db": -10
+ }
+]

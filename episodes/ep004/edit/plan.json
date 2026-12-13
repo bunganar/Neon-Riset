@@ -1,0 +1,70 @@
+{
+ "B1": {
+  "v": [
+   "V01a"
+  ],
+  "text": [
+   "date",
+   "2010 · NATANZ"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep004-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep004-b3.mp4"
+  ],
+  "ovl": [
+   "renders/remotion/ep004-subscribe-ovl.mov",
+   0.5
+  ]
+ },
+ "B4": {
+  "v": [
+   "N01a"
+  ],
+  "text": [
+   "lower",
+   "Air-Gapped Industrial Control Systems"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep004-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "A01a"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep004-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "S01",
+   "V01b"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep004-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep004-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "F01a"
+  ]
+ }
+}

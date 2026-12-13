@@ -1,0 +1,114 @@
+{
+ "B1": {
+  "v": [
+   "D01a"
+  ],
+  "text": [
+   "date",
+   "MAY 7, 2021"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep002-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep002-b3.mp4"
+  ],
+  "ovl": [
+   "renders/remotion/ep002-subscribe-ovl.mov",
+   0.5
+  ]
+ },
+ "B4": {
+  "v": [
+   "V01a"
+  ],
+  "text": [
+   "lower",
+   "Colonial Pipeline",
+   "100+ Million Gallons / Day"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep002-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "D02a"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep002-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "D01b"
+  ],
+  "text": [
+   "lower",
+   "May 7, 2021",
+   "Pipeline Halted"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep002-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "V01b"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep002-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "D02b"
+  ]
+ },
+ "B13": {
+  "v": [
+   "F01a"
+  ],
+  "text": [
+   "date",
+   "JUNE 7, 2021 · 63.7 BITCOIN SEIZED"
+  ]
+ },
+ "B14": {
+  "v": [
+   "r:renders/remotion/ep002-b14.mp4"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep002-b15.mp4"
+  ],
+  "text": [
+   "quote",
+   "We will follow the money and deprive cybercriminals of their illicit proceeds.",
+   "DOJ"
+  ]
+ },
+ "B16": {
+  "v": [
+   "r:renders/remotion/ep002-b16.mp4"
+  ]
+ },
+ "B17": {
+  "v": [
+   "D03a"
+  ]
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "B1": {
+  "v": [
+   "D02b",
+   "D02a"
+  ],
+  "ovl": [
+   "renders/remotion/ep010-b1-ovl.mov",
+   0.2
+  ]
+ },
+ "B2": {
+  "v": [
+   "D02e"
+  ],
+  "text": [
+   "date",
+   "2 January 1900"
+  ]
+ },
+ "B3": {
+  "v": [
+   "D02c"
+  ]
+ },
+ "B4": {
+  "v": [
+   "D01f"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep010-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "N02a"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep010-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "N01b"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep010-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "N02b"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep010-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "N01c"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep010-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "D02d"
+  ]
+ },
+ "B15": {
+  "v": [
+   "D03"
+  ],
+  "text": [
+   "date",
+   "2 August 1885"
+  ]
+ },
+ "B16": {
+  "v": [
+   "r:renders/remotion/ep010-b16.mp4"
+  ]
+ },
+ "B17": {
+  "v": [
+   "N01d"
+  ]
+ },
+ "B18": {
+  "v": [
+   "r:renders/remotion/ep010-b18.mp4"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep010-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep010-b20.mp4"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep010-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "D02e"
+  ],
+  "text": [
+   "lower",
+   "Up to 15,000 workers",
+   "$1.50 a day for a labourer"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep010-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "D02d",
+   "D02c"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep010-b25.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "D02a"
+  ]
+ },
+ "B27": {
+  "v": [
+   "D02b"
+  ],
+  "text": [
+   "date",
+   "17 January 1900"
+  ]
+ },
+ "B28": {
+  "v": [
+   "r:renders/remotion/ep010-b28.mp4"
+  ]
+ },
+ "B29": {
+  "v": [
+   "r:renders/remotion/ep010-b29.mp4"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep010-b30.mp4"
+  ]
+ },
+ "B31": {
+  "v": [
+   "V01a"
+  ]
+ },
+ "B32": {
+  "v": [
+   "D03"
+  ]
+ },
+ "B33": {
+  "v": [
+   "r:renders/remotion/ep010-b33.mp4"
+  ]
+ },
+ "B34": {
+  "v": [
+   "r:renders/remotion/ep010-b34.mp4"
+  ]
+ },
+ "B35": {
+  "v": [
+   "r:renders/remotion/ep010-b35.mp4"
+  ]
+ },
+ "B36": {
+  "v": [
+   "r:renders/remotion/ep010-b36.mp4"
+  ]
+ },
+ "B37": {
+  "v": [
+   "N01i"
+  ],
+  "ovl": [
+   "renders/remotion/ep010-subscribe-ovl.mov",
+   1.5
+  ]
+ },
+ "B38": {
+  "v": [
+   "r:renders/remotion/ep010-b38.mp4"
+  ]
+ },
+ "B39": {
+  "v": [
+   "D01k",
+   "D01p"
+  ]
+ },
+ "B40": {
+  "v": [
+   "V02a"
+  ]
+ },
+ "B41": {
+  "v": [
+   "D02b"
+  ],
+  "ovl": [
+   "renders/remotion/ep010-b41-ovl.mov",
+   0.2
+  ]
+ }
+}

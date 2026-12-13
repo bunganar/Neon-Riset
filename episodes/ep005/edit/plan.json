@@ -1,0 +1,73 @@
+{
+ "B1": {
+  "v": [
+   "F01a"
+  ],
+  "text": [
+   "date",
+   "JANUARY 21, 2025"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep005-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep005-b3.mp4"
+  ],
+  "ovl": [
+   "renders/remotion/ep005-subscribe-ovl.mov",
+   0.5
+  ]
+ },
+ "B4": {
+  "v": [
+   "V01a"
+  ],
+  "text": [
+   "lower",
+   "Tor Hidden Services & Bitcoin"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep005-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "V02a"
+  ],
+  "text": [
+   "date",
+   "OCTOBER 2013 · TAKEDOWN"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep005-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep005-b8.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "F01b"
+  ],
+  "text": [
+   "lower",
+   "FBI JCODE",
+   "Modern Darknet Enforcement"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep005-b10.mp4"
+  ]
+ }
+}

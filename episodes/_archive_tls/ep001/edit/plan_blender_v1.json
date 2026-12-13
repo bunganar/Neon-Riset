@@ -1,0 +1,597 @@
+{
+ "B1": {
+  "v": [
+   "S37"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/3d/city_cutaway/city_cutaway_b2_1080p.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "S34",
+   "S36"
+  ],
+  "text": [
+   "lower",
+   "Nearly 9 million people"
+  ]
+ },
+ "B4": {
+  "v": [
+   "S42"
+  ],
+  "text": [
+   "title",
+   "THE RACE UNDER MANHATTAN"
+  ]
+ },
+ "B5": {
+  "v": [
+   "S11"
+  ],
+  "text": [
+   "date",
+   "1842"
+  ]
+ },
+ "B6": {
+  "v": [
+   "S12"
+  ],
+  "text": [
+   "lower",
+   "Built by almost 4,000 immigrants",
+   "NYC DEP"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep001-watersheds.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep001-gravity.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "S17",
+   "S18"
+  ],
+  "text": [
+   "lower",
+   "Hillview Reservoir",
+   "Yonkers"
+  ]
+ },
+ "B9a": {
+  "v": [
+   "S02",
+   "S01"
+  ],
+  "text": [
+   "lower",
+   "1,100 ft below the Hudson",
+   "Catskill Aqueduct, 92 miles"
+  ]
+ },
+ "B9b": {
+  "v": [
+   "S10",
+   "S08"
+  ],
+  "text": [
+   "lower",
+   "Storage: 550 billion gallons",
+   "NYC DEP"
+  ]
+ },
+ "B10": {
+  "v": [
+   "S04",
+   "S01"
+  ],
+  "text": [
+   "date",
+   "1917"
+  ]
+ },
+ "B11": {
+  "v": [
+   "S05",
+   "S07"
+  ]
+ },
+ "B12": {
+  "v": [
+   "S01"
+  ],
+  "text": [
+   "lower",
+   "No bypass"
+  ]
+ },
+ "B13": {
+  "v": [
+   "S43"
+  ],
+  "text": [
+   "date",
+   "1936"
+  ]
+ },
+ "B14": {
+  "v": [
+   "S05",
+   "S07"
+  ],
+  "text": [
+   "lower",
+   "City Tunnel No. 2",
+   "1936"
+  ]
+ },
+ "B15": {
+  "v": [
+   "S35",
+   "S34"
+  ],
+  "text": [
+   "lower",
+   "Not shut down and inspected since 1917 and 1936",
+   "Gothamist, 2021"
+  ]
+ },
+ "B16": {
+  "v": [
+   "S38"
+  ]
+ },
+ "B16a": {
+  "v": [
+   "S61"
+  ]
+ },
+ "B17": {
+  "v": [
+   "S44"
+  ],
+  "text": [
+   "date",
+   "1954"
+  ]
+ },
+ "B18": {
+  "v": [
+   "S31",
+   "S30"
+  ]
+ },
+ "B18a": {
+  "v": [
+   "S09",
+   "S19"
+  ],
+  "text": [
+   "lower",
+   "Delaware system complete: 1965"
+  ]
+ },
+ "B19": {
+  "v": [
+   "S25"
+  ],
+  "text": [
+   "date",
+   "1970"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep001-stage1.mp4"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep001-section.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "S46"
+  ]
+ },
+ "B23": {
+  "v": [
+   "S47",
+   "S48"
+  ],
+  "text": [
+   "lower",
+   "Sandhogs",
+   "Laborers' Local 147"
+  ]
+ },
+ "B24": {
+  "v": [
+   "S22"
+  ],
+  "text": [
+   "lower",
+   "Croton · New Croton · Tunnel 1 · Tunnel 2"
+  ]
+ },
+ "B25": {
+  "v": [
+   "S49"
+  ],
+  "text": [
+   "quote",
+   "\"Shafts are usually wet… cold miserable places.\"",
+   "Dale Estus, sandhog 1972–2009"
+  ]
+ },
+ "B26": {
+  "v": [
+   "r:renders/remotion/ep001-memorial.mp4"
+  ]
+ },
+ "B27": {
+  "v": [
+   "r:renders/remotion/ep001-memorial-hold.mp4"
+  ]
+ },
+ "B27a": {
+  "v": [
+   "S51"
+  ],
+  "text": [
+   "lower",
+   "South Gate House",
+   "Central Park"
+  ]
+ },
+ "B28": {
+  "v": [
+   "S23"
+  ],
+  "text": [
+   "date",
+   "August 13, 1998"
+  ]
+ },
+ "B29": {
+  "v": [
+   "r:renders/3d/stage_cutaway/stage_b29_1080p.mp4"
+  ]
+ },
+ "B29a": {
+  "v": [
+   "S30"
+  ],
+  "text": [
+   "lower",
+   "4 valve chambers",
+   "built to connect future stages"
+  ]
+ },
+ "B30": {
+  "v": [
+   "S35"
+  ],
+  "text": [
+   "lower",
+   "Stage 1 cost: $1 billion"
+  ]
+ },
+ "B31": {
+  "v": [
+   "S52",
+   "S53"
+  ],
+  "text": [
+   "lower",
+   "Van Cortlandt Park"
+  ]
+ },
+ "B32": {
+  "v": [
+   "r:renders/3d/valve_chamber/valve_chamber_a1_1080p.mp4"
+  ]
+ },
+ "B33": {
+  "v": [
+   "r:renders/3d/valve_chamber/valve_chamber_a2_1080p.mp4"
+  ]
+ },
+ "B34": {
+  "v": [
+   "S08",
+   "S20",
+   "S27"
+  ],
+  "text": [
+   "lower",
+   "Catskill + Delaware = 90% of the city's drinking water"
+  ]
+ },
+ "B35": {
+  "v": [
+   "S37"
+  ],
+  "text": [
+   "lower",
+   "About 1.3 billion gallons a day",
+   "NYC DEP"
+  ]
+ },
+ "B35a": {
+  "v": [
+   "r:renders/remotion/ep001-demand.mp4"
+  ]
+ },
+ "B35b": {
+  "v": [
+   "S62"
+  ],
+  "text": [
+   "lower",
+   "Not more water. A spare."
+  ]
+ },
+ "B36": {
+  "v": [
+   "r:renders/remotion/ep001-stage1-serves.mp4"
+  ]
+ },
+ "B37": {
+  "v": [
+   "S34"
+  ],
+  "text": [
+   "lower",
+   "Stage 2 Manhattan: due 2008",
+   "NYC DEP, 2001"
+  ]
+ },
+ "B37a": {
+  "v": [
+   "S24"
+  ],
+  "text": [
+   "lower",
+   "1998 plan: Stage 2 about $1 billion, done 2008"
+  ]
+ },
+ "B38": {
+  "v": [
+   "S54",
+   "S55"
+  ]
+ },
+ "B39": {
+  "v": [
+   "r:renders/3d/tbm/tbm_d_1080p.mp4"
+  ]
+ },
+ "B40": {
+  "v": [
+   "S56"
+  ],
+  "text": [
+   "lower",
+   "About 50 ft of rock per day",
+   "PBS Building Big"
+  ]
+ },
+ "B41": {
+  "v": [
+   "r:renders/3d/stage_cutaway/stage_b41_1080p.mp4"
+  ]
+ },
+ "B42": {
+  "v": [
+   "S63"
+  ]
+ },
+ "B43": {
+  "v": [
+   "S36"
+  ],
+  "text": [
+   "date",
+   "2008"
+  ]
+ },
+ "B44": {
+  "v": [
+   "S35"
+  ],
+  "text": [
+   "date",
+   "October 16, 2013"
+  ]
+ },
+ "B45": {
+  "v": [
+   "S14"
+  ],
+  "text": [
+   "lower",
+   "First tunnel segment activated in 15 years",
+   "NYC DEP"
+  ]
+ },
+ "B45a": {
+  "v": [
+   "S24"
+  ],
+  "text": [
+   "lower",
+   "$4.5 billion committed by the Bloomberg administration",
+   "NYC DEP, 2013"
+  ]
+ },
+ "B46": {
+  "v": [
+   "S26"
+  ]
+ },
+ "B47": {
+  "v": [
+   "S26",
+   "r:renders/remotion/ep001-routes-later.mp4"
+  ]
+ },
+ "B48": {
+  "v": [
+   "S58",
+   "S59"
+  ],
+  "text": [
+   "lower",
+   "Shaft 17B · Long Island City",
+   "Shaft 18B · Maspeth"
+  ]
+ },
+ "B49": {
+  "v": [
+   "r:renders/3d/final_shafts/shafts_b49_1080p.mp4"
+  ]
+ },
+ "B50": {
+  "v": [
+   "r:renders/3d/final_shafts/shafts_b50_1080p.mp4"
+  ]
+ },
+ "B51": {
+  "v": [
+   "S64"
+  ],
+  "text": [
+   "lower",
+   "Contract: $355 million",
+   "Gothamist, 2021"
+  ]
+ },
+ "B52": {
+  "v": [
+   "S65"
+  ],
+  "text": [
+   "lower",
+   "2021 estimate: 2026",
+   "Gothamist"
+  ]
+ },
+ "B53": {
+  "v": [
+   "S66"
+  ],
+  "text": [
+   "lower",
+   "Brooklyn-Queens leg into service: 2032",
+   "DEP Commissioner, March 2024"
+  ]
+ },
+ "B54": {
+  "v": [
+   "r:renders/remotion/ep001-timeline.mp4"
+  ]
+ },
+ "B55": {
+  "v": [
+   "S30"
+  ],
+  "text": [
+   "lower",
+   "1998 estimate: complete in 2020, $5.5–6 billion"
+  ]
+ },
+ "B56": {
+  "v": [
+   "S22"
+  ],
+  "text": [
+   "quote",
+   "\"I worked on it from 1978 and am still working for it today.\"",
+   "Richard Fitzsimmons, Local 147"
+  ]
+ },
+ "B57": {
+  "v": [
+   "S67"
+  ]
+ },
+ "B58": {
+  "v": [
+   "r:renders/remotion/ep001-tunnel2-drains.mp4"
+  ]
+ },
+ "B59": {
+  "v": [
+   "S05"
+  ]
+ },
+ "B60": {
+  "v": [
+   "S68"
+  ],
+  "text": [
+   "lower",
+   "Goal: inspect and repair Tunnels 1 and 2 for the first time",
+   "NYC DEP"
+  ]
+ },
+ "B61": {
+  "v": [
+   "S60"
+  ]
+ },
+ "B62": {
+  "v": [
+   "S13",
+   "r:renders/remotion/ep001-routes-later.mp4"
+  ]
+ },
+ "B63": {
+  "v": [
+   "S27"
+  ],
+  "text": [
+   "lower",
+   "City Water Tunnel No. 3",
+   "about 60 miles"
+  ]
+ },
+ "B64": {
+  "v": [
+   "S37"
+  ]
+ },
+ "B65": {
+  "v": [
+   "S36",
+   "S34"
+  ]
+ },
+ "B66": {
+  "v": [
+   "r:renders/3d/city_cutaway/city_cutaway_b66_1080p.mp4"
+  ]
+ },
+ "B67": {
+  "v": [
+   "S37"
+  ]
+ },
+ "B68": {
+  "v": [
+   "S20"
+  ]
+ }
+}

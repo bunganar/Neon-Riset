@@ -1,0 +1,451 @@
+{
+ "B1": {
+  "v": [
+   "V01a"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep005-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "S01",
+   "P01"
+  ]
+ },
+ "B4": {
+  "v": [
+   "V02a"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep005-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "V05a"
+  ],
+  "text": [
+   "date",
+   "Sunday, Dec. 28, 1879 — about 7:15 p.m."
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep005-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep005-b8.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "S02",
+   "V05b"
+  ]
+ },
+ "B9a": {
+  "v": [
+   "r:renders/remotion/ep005-b9a.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep005-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "V05b"
+  ]
+ },
+ "B12": {
+  "v": [
+   "r:renders/remotion/ep005-b12.mp4"
+  ]
+ },
+ "B13": {
+  "v": [
+   "V03a"
+  ]
+ },
+ "B14": {
+  "v": [
+   "V04a"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep005-b15.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "r:renders/remotion/ep005-b16.mp4"
+  ]
+ },
+ "B16a": {
+  "v": [
+   "P01"
+  ],
+  "text": [
+   "quote",
+   "observing the effects of a high wind when a train of carriages is running over the bridge",
+   "Gen. Hutchinson, March 1878"
+  ]
+ },
+ "B17": {
+  "v": [
+   "V05a"
+  ]
+ },
+ "B18": {
+  "v": [
+   "r:renders/remotion/ep005-b18.mp4"
+  ]
+ },
+ "B19": {
+  "v": [
+   "V02b"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep005-b20.mp4"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep005-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "r:renders/remotion/ep005-b22.mp4"
+  ]
+ },
+ "B23": {
+  "v": [
+   "S03",
+   "V05a",
+   "V05b"
+  ]
+ },
+ "B24": {
+  "v": [
+   "P02"
+  ],
+  "text": [
+   "quote",
+   "he must have misunderstood the nature of that report",
+   "Court of Inquiry, 1880"
+  ]
+ },
+ "B25": {
+  "v": [
+   "S04"
+  ]
+ },
+ "B25a": {
+  "v": [
+   "r:renders/remotion/ep005-b25a.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "r:renders/remotion/ep005-b26.mp4"
+  ]
+ },
+ "B26a": {
+  "v": [
+   "r:renders/remotion/ep005-b26a.mp4"
+  ]
+ },
+ "B26b": {
+  "v": [
+   "V05b",
+   "S04",
+   "P02",
+   "V03b"
+  ]
+ },
+ "B26c": {
+  "v": [
+   "r:renders/remotion/ep005-b26c.mp4"
+  ]
+ },
+ "B26d": {
+  "v": [
+   "r:renders/remotion/ep005-b26d.mp4"
+  ]
+ },
+ "B26e": {
+  "v": [
+   "r:renders/remotion/ep005-b26e.mp4"
+  ],
+  "text": [
+   "date",
+   "October 1879"
+  ]
+ },
+ "B27": {
+  "v": [
+   "P03"
+  ],
+  "text": [
+   "quote",
+   "badly designed, badly constructed, and badly maintained",
+   "H. C. Rothery, 1880"
+  ]
+ },
+ "B28": {
+  "v": [
+   "V05b"
+  ]
+ },
+ "B29": {
+  "v": [
+   "P04"
+  ],
+  "text": [
+   "quote",
+   "no understood rule in the engineering profession regarding wind pressure in railway structures",
+   "Yolland and Barlow, 1880"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep005-b30.mp4"
+  ]
+ },
+ "B31": {
+  "v": [
+   "V03b"
+  ]
+ },
+ "B32": {
+  "v": [
+   "r:renders/remotion/ep005-b32.mp4"
+  ]
+ },
+ "B33": {
+  "v": [
+   "V01b"
+  ]
+ },
+ "B34": {
+  "v": [
+   "r:renders/remotion/ep005-b34.mp4"
+  ]
+ },
+ "B35": {
+  "v": [
+   "r:renders/remotion/ep005-b35.mp4"
+  ]
+ },
+ "B36": {
+  "v": [
+   "r:renders/remotion/ep005-b36.mp4"
+  ]
+ },
+ "B37": {
+  "v": [
+   "r:renders/remotion/ep005-b37.mp4"
+  ]
+ },
+ "B38": {
+  "v": [
+   "V01c"
+  ]
+ },
+ "B39": {
+  "v": [
+   "P05"
+  ],
+  "text": [
+   "lower",
+   "53,000 tonnes of steel",
+   "Network Rail"
+  ]
+ },
+ "B40": {
+  "v": [
+   "r:renders/remotion/ep005-b40.mp4"
+  ]
+ },
+ "B41": {
+  "v": [
+   "r:renders/remotion/ep005-b41.mp4"
+  ]
+ },
+ "B42": {
+  "v": [
+   "V04a"
+  ]
+ },
+ "B43": {
+  "v": [
+   "r:renders/remotion/ep005-b43.mp4"
+  ]
+ },
+ "B44": {
+  "v": [
+   "r:renders/remotion/ep005-b44.mp4"
+  ]
+ },
+ "B45": {
+  "v": [
+   "V02c"
+  ]
+ },
+ "B46": {
+  "v": [
+   "r:renders/remotion/ep005-b46.mp4"
+  ]
+ },
+ "B47": {
+  "v": [
+   "P06"
+  ],
+  "text": [
+   "lower",
+   "6.5 million rivets",
+   "4,200 tons of rivets alone · Network Rail"
+  ]
+ },
+ "B48": {
+  "v": [
+   "V01a"
+  ]
+ },
+ "B49": {
+  "v": [
+   "P07"
+  ],
+  "text": [
+   "lower",
+   "At least 73 died, 1882 to 1890",
+   "estimate by The Briggers, Queensferry"
+  ]
+ },
+ "B50": {
+  "v": [
+   "V03a"
+  ],
+  "text": [
+   "lower",
+   "Memorials in Queensferry and North Queensferry"
+  ]
+ },
+ "B51": {
+  "v": [
+   "r:renders/remotion/ep005-b51.mp4"
+  ]
+ },
+ "B52": {
+  "v": [
+   "V04b"
+  ]
+ },
+ "B52a": {
+  "v": [
+   "V01b",
+   "S05",
+   "V04b"
+  ],
+  "text": [
+   "lower",
+   "Photographs: Evelyn Carey · account: Wilhelm Westhofen, Engineering, 1890"
+  ]
+ },
+ "B52b": {
+  "v": [
+   "r:renders/remotion/ep005-b52b.mp4"
+  ]
+ },
+ "B53": {
+  "v": [
+   "P08"
+  ],
+  "text": [
+   "date",
+   "Jan. 24, 1890 — first train across"
+  ]
+ },
+ "B54": {
+  "v": [
+   "r:renders/remotion/ep005-b54.mp4"
+  ],
+  "text": [
+   "date",
+   "March 4, 1890"
+  ]
+ },
+ "B55": {
+  "v": [
+   "r:renders/remotion/ep005-b55.mp4"
+  ]
+ },
+ "B56": {
+  "v": [
+   "V01b"
+  ]
+ },
+ "B57": {
+  "v": [
+   "r:renders/remotion/ep005-b57.mp4"
+  ]
+ },
+ "B58": {
+  "v": [
+   "V02a"
+  ]
+ },
+ "B59": {
+  "v": [
+   "r:renders/remotion/ep005-b59.mp4"
+  ]
+ },
+ "B60": {
+  "v": [
+   "V03b"
+  ]
+ },
+ "B61": {
+  "v": [
+   "r:renders/remotion/ep005-b61.mp4"
+  ]
+ },
+ "B62": {
+  "v": [
+   "V05a"
+  ]
+ },
+ "B63": {
+  "v": [
+   "r:renders/remotion/ep005-b63.mp4"
+  ]
+ },
+ "B64": {
+  "v": [
+   "S01",
+   "P03"
+  ]
+ },
+ "B65": {
+  "v": [
+   "r:renders/remotion/ep005-b65.mp4"
+  ]
+ },
+ "B66": {
+  "v": [
+   "V01c"
+  ]
+ }
+}

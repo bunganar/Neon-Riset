@@ -1,0 +1,365 @@
+{
+ "B1": {
+  "v": [
+   "D01a"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep006-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "D02a"
+  ]
+ },
+ "B4": {
+  "v": [
+   "r:renders/remotion/ep006-b4.mp4"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep006-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "S04",
+   "D01b"
+  ]
+ },
+ "B6a": {
+  "v": [
+   "D02b"
+  ],
+  "text": [
+   "date",
+   "April 4, 1953 — the viaduct opens"
+  ]
+ },
+ "B6b": {
+  "v": [
+   "P01"
+  ],
+  "text": [
+   "quote",
+   "This viaduct will lead to even greater things",
+   "Mayor Allan Pomeroy, 1953"
+  ]
+ },
+ "B6c": {
+  "v": [
+   "P02"
+  ],
+  "text": [
+   "lower",
+   "19,000 vehicles a day in 1953",
+   "88,000 by the mid-1960s"
+  ]
+ },
+ "B6d": {
+  "v": [
+   "D02a"
+  ],
+  "text": [
+   "quote",
+   "half-baked",
+   "architect Paul Thiry"
+  ]
+ },
+ "B6e": {
+  "v": [
+   "r:renders/remotion/ep006-b6e.mp4"
+  ]
+ },
+ "B6f": {
+  "v": [
+   "r:renders/remotion/ep006-b6f.mp4"
+  ],
+  "text": [
+   "date",
+   "October 1989 — Loma Prieta earthquake"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep006-b7.mp4"
+  ],
+  "text": [
+   "date",
+   "February 2001 — magnitude 6.8"
+  ]
+ },
+ "B8": {
+  "v": [
+   "D01b"
+  ],
+  "text": [
+   "lower",
+   "WSDOT: it would have collapsed had the quake lasted a few moments longer"
+  ]
+ },
+ "B8a": {
+  "v": [
+   "r:renders/remotion/ep006-b8a.mp4"
+  ]
+ },
+ "B8b": {
+  "v": [
+   "D01c"
+  ],
+  "text": [
+   "lower",
+   "Nisqually earthquake: 40 seconds, 30 miles deep"
+  ]
+ },
+ "B8c": {
+  "v": [
+   "r:renders/remotion/ep006-b8c.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep006-b9.mp4"
+  ]
+ },
+ "B9a": {
+  "v": [
+   "r:renders/remotion/ep006-b9a.mp4"
+  ]
+ },
+ "B9b": {
+  "v": [
+   "r:renders/remotion/ep006-b9b.mp4"
+  ]
+ },
+ "B9c": {
+  "v": [
+   "P03"
+  ],
+  "text": [
+   "quote",
+   "posed exceptionally high risks and costs",
+   "2006 state fact sheet, as summarised by HistoryLink"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep006-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "D02b"
+  ]
+ },
+ "B12": {
+  "v": [
+   "r:renders/remotion/ep006-b12.mp4"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep006-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "S05",
+   "P04"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep006-b15.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "r:renders/remotion/ep006-b16.mp4"
+  ]
+ },
+ "B16a": {
+  "v": [
+   "r:renders/remotion/ep006-b16a.mp4"
+  ]
+ },
+ "B17": {
+  "v": [
+   "D01c"
+  ]
+ },
+ "B18": {
+  "v": [
+   "r:renders/remotion/ep006-b18.mp4"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep006-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep006-b20.mp4"
+  ]
+ },
+ "B21": {
+  "v": [
+   "D01a"
+  ]
+ },
+ "B22": {
+  "v": [
+   "P04"
+  ],
+  "text": [
+   "date",
+   "July 30, 2013 — digging begins"
+  ]
+ },
+ "B23": {
+  "v": [
+   "D02a"
+  ]
+ },
+ "B24": {
+  "v": [
+   "r:renders/remotion/ep006-b24.mp4"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep006-b25.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "r:renders/remotion/ep006-b26.mp4"
+  ]
+ },
+ "B27": {
+  "v": [
+   "r:renders/remotion/ep006-b27.mp4"
+  ]
+ },
+ "B28": {
+  "v": [
+   "r:renders/remotion/ep006-b28.mp4"
+  ]
+ },
+ "B29": {
+  "v": [
+   "r:renders/remotion/ep006-b29.mp4"
+  ]
+ },
+ "B30": {
+  "v": [
+   "S01",
+   "P03"
+  ]
+ },
+ "B31": {
+  "v": [
+   "D01b"
+  ]
+ },
+ "B32": {
+  "v": [
+   "r:renders/remotion/ep006-b32.mp4"
+  ]
+ },
+ "B33": {
+  "v": [
+   "D02b"
+  ]
+ },
+ "B34": {
+  "v": [
+   "r:renders/remotion/ep006-b34.mp4"
+  ]
+ },
+ "B35": {
+  "v": [
+   "r:renders/remotion/ep006-b35.mp4"
+  ],
+  "text": [
+   "date",
+   "April 4, 2017 — breakthrough"
+  ]
+ },
+ "B36": {
+  "v": [
+   "D01c"
+  ]
+ },
+ "B37": {
+  "v": [
+   "S03",
+   "D01c"
+  ]
+ },
+ "B38": {
+  "v": [
+   "D02a"
+  ]
+ },
+ "B39": {
+  "v": [
+   "r:renders/remotion/ep006-b39.mp4"
+  ]
+ },
+ "B40": {
+  "v": [
+   "P05"
+  ],
+  "text": [
+   "lower",
+   "2019 jury: contractors' claim denied",
+   "contractors pay WSDOT $57.2 m for 867 days of delay"
+  ]
+ },
+ "B41": {
+  "v": [
+   "D02a"
+  ]
+ },
+ "B42": {
+  "v": [
+   "r:renders/remotion/ep006-b42.mp4"
+  ]
+ },
+ "B43": {
+  "v": [
+   "r:renders/remotion/ep006-b43.mp4"
+  ]
+ },
+ "B44": {
+  "v": [
+   "D01a"
+  ]
+ },
+ "B45": {
+  "v": [
+   "r:renders/remotion/ep006-b45.mp4"
+  ]
+ },
+ "B46": {
+  "v": [
+   "r:renders/remotion/ep006-b46.mp4"
+  ]
+ },
+ "B47": {
+  "v": [
+   "S03",
+   "D01a"
+  ]
+ },
+ "B48": {
+  "v": [
+   "D02b"
+  ]
+ }
+}

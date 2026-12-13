@@ -1,0 +1,228 @@
+{
+ "B1": {
+  "v": [
+   "D01a"
+  ],
+  "ovl": [
+   "renders/remotion/ep011-b1-ovl.mov",
+   0.2
+  ]
+ },
+ "B2": {
+  "v": [
+   "V02d",
+   "V02a"
+  ]
+ },
+ "B3": {
+  "v": [
+   "V01c"
+  ]
+ },
+ "B4": {
+  "v": [
+   "D01f"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep011-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "r:renders/remotion/ep011-b6.mp4"
+  ]
+ },
+ "B7": {
+  "v": [
+   "D01g"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep011-b8.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "V02f"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep011-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep011-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "V02b",
+   "D01f"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep011-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "r:renders/remotion/ep011-b14.mp4"
+  ]
+ },
+ "B15": {
+  "v": [
+   "D01e"
+  ]
+ },
+ "B16": {
+  "v": [
+   "D01j"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep011-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "r:renders/remotion/ep011-b18.mp4"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep011-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "D01l"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep011-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "V02a"
+  ],
+  "ovl": [
+   "renders/remotion/ep011-b22-ovl.mov",
+   0.2
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep011-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "V02c"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep011-b25.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "D01b"
+  ]
+ },
+ "B27": {
+  "v": [
+   "r:renders/remotion/ep011-b27.mp4"
+  ]
+ },
+ "B28": {
+  "v": [
+   "V02e"
+  ]
+ },
+ "B29": {
+  "v": [
+   "V01a"
+  ]
+ },
+ "B30": {
+  "v": [
+   "V01b"
+  ]
+ },
+ "B31": {
+  "v": [
+   "V02g"
+  ]
+ },
+ "B32": {
+  "v": [
+   "r:renders/remotion/ep011-b32.mp4"
+  ]
+ },
+ "B33": {
+  "v": [
+   "r:renders/remotion/ep011-b33.mp4"
+  ]
+ },
+ "B34": {
+  "v": [
+   "V02d",
+   "V02h"
+  ]
+ },
+ "B35": {
+  "v": [
+   "V02i",
+   "V01e"
+  ]
+ },
+ "B36": {
+  "v": [
+   "D01c"
+  ]
+ },
+ "B37": {
+  "v": [
+   "r:renders/remotion/ep011-b37.mp4"
+  ]
+ },
+ "B38": {
+  "v": [
+   "D01m"
+  ]
+ },
+ "B39": {
+  "v": [
+   "r:renders/remotion/ep011-b39.mp4"
+  ]
+ },
+ "B40": {
+  "v": [
+   "D01n"
+  ],
+  "ovl": [
+   "renders/remotion/ep011-subscribe-ovl.mov",
+   1.5
+  ]
+ },
+ "B41": {
+  "v": [
+   "r:renders/remotion/ep011-b41.mp4"
+  ]
+ },
+ "B42": {
+  "v": [
+   "D01p"
+  ]
+ }
+}

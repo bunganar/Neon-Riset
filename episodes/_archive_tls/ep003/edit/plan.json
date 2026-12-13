@@ -1,0 +1,639 @@
+{
+ "B1": {
+  "v": [
+   "X01",
+   "r:renders/remotion/ep003-b2-straw.mp4"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep003-b2-straw.mp4@5.067"
+  ]
+ },
+ "B3": {
+  "v": [
+   "P01"
+  ],
+  "text": [
+   "lower",
+   "90% of the valley's drinking water",
+   "one intake"
+  ]
+ },
+ "B4": {
+  "v": [
+   "X01"
+  ]
+ },
+ "B5": {
+  "v": [
+   "X01"
+  ],
+  "text": [
+   "title",
+   "THE LAST STRAW"
+  ]
+ },
+ "B6": {
+  "v": [
+   "N02a"
+  ],
+  "text": [
+   "lower",
+   "Lake Mead",
+   "behind Hoover Dam"
+  ]
+ },
+ "B7": {
+  "v": [
+   "N02d"
+  ],
+  "text": [
+   "date",
+   "1971 — Intake 1"
+  ]
+ },
+ "B7a": {
+  "v": [
+   "S02",
+   "X01"
+  ],
+  "text": [
+   "date",
+   "Dec 1971 — 1,160 ft"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep003-b8-intake1.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep003-b9-intake2.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "N02a"
+  ]
+ },
+ "B10a": {
+  "v": [
+   "N02d"
+  ],
+  "text": [
+   "date",
+   "Jul 1983 — 1,225.44 ft — highest on record"
+  ]
+ },
+ "B10b": {
+  "v": [
+   "X01"
+  ],
+  "text": [
+   "date",
+   "Dec 1999 — 1,213.94 ft"
+  ]
+ },
+ "B11": {
+  "v": [
+   "X02"
+  ],
+  "text": [
+   "lower",
+   "About 160 ft lower since 2000",
+   "SNWA"
+  ]
+ },
+ "B11a": {
+  "v": [
+   "X02"
+  ],
+  "text": [
+   "date",
+   "Dec 2000 — 1,196.12 ft"
+  ]
+ },
+ "B12": {
+  "v": [
+   "r:renders/remotion/ep003-b12-falling.mp4"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep003-b13-doc.mp4"
+  ]
+ },
+ "B13a": {
+  "v": [
+   "r:renders/remotion/ep003-b13a-plan.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "A01"
+  ]
+ },
+ "B14a": {
+  "v": [
+   "r:renders/remotion/ep003-b14a-straws.mp4"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep003-b15-route.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "r:renders/remotion/ep003-b15-route.mp4@6.500"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep003-b17-tunnel.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "X01"
+  ],
+  "text": [
+   "lower",
+   "The intake sits on the lake bed"
+  ]
+ },
+ "B19": {
+  "v": [
+   "P03"
+  ],
+  "text": [
+   "lower",
+   "Illustration",
+   "not the Lake Mead machine"
+  ]
+ },
+ "B19a": {
+  "v": [
+   "r:renders/remotion/ep003-b19a-tbm.mp4"
+  ]
+ },
+ "B19b": {
+  "v": [
+   "P05",
+   "P06"
+  ],
+  "text": [
+   "lower",
+   "Illustration"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep003-b20-shaft.mp4"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep003-b21-pressure.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "P07"
+  ],
+  "text": [
+   "lower",
+   "15 bar ≈ the pressure 500 ft under water"
+  ]
+ },
+ "B22a": {
+  "v": [
+   "r:renders/remotion/ep003-b22a-pressure.mp4"
+  ]
+ },
+ "B23": {
+  "v": [
+   "P03"
+  ],
+  "text": [
+   "date",
+   "July 2010 — the starter tunnel"
+  ]
+ },
+ "B24": {
+  "v": [
+   "r:renders/remotion/ep003-b24-fault.mp4"
+  ]
+ },
+ "B25": {
+  "v": [
+   "P08"
+  ],
+  "text": [
+   "lower",
+   "Illustration"
+  ]
+ },
+ "B26": {
+  "v": [
+   "r:renders/remotion/ep003-b26-reroute.mp4"
+  ]
+ },
+ "B27": {
+  "v": [
+   "P04"
+  ],
+  "text": [
+   "lower",
+   "+$39.5 million  ·  593 days later",
+   "Boulder City Review (2013)"
+  ]
+ },
+ "B27a": {
+  "v": [
+   "P04"
+  ],
+  "text": [
+   "lower",
+   "Illustration"
+  ]
+ },
+ "B28": {
+  "v": [
+   "X01"
+  ],
+  "text": [
+   "date",
+   "June 2012"
+  ]
+ },
+ "B29": {
+  "v": [
+   "X01"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep003-b30-riser.mp4"
+  ]
+ },
+ "B31": {
+  "v": [
+   "r:renders/remotion/ep003-b31-riser.mp4"
+  ]
+ },
+ "B31a": {
+  "v": [
+   "r:renders/remotion/ep003-b31-riser.mp4@9.133"
+  ]
+ },
+ "B32": {
+  "v": [
+   "P10"
+  ],
+  "text": [
+   "lower",
+   "March 2012",
+   "Illustration: floating crane"
+  ]
+ },
+ "B33": {
+  "v": [
+   "r:renders/remotion/ep003-b33-concrete.mp4"
+  ]
+ },
+ "B34": {
+  "v": [
+   "r:renders/remotion/ep003-b34-gap.mp4"
+  ]
+ },
+ "B35": {
+  "v": [
+   "P05"
+  ],
+  "text": [
+   "date",
+   "Dec 10, 2014 — the machine reaches the intake"
+  ]
+ },
+ "B36": {
+  "v": [
+   "r:renders/remotion/ep003-b36-plug.mp4"
+  ]
+ },
+ "B37": {
+  "v": [
+   "P09"
+  ],
+  "text": [
+   "date",
+   "September 2015"
+  ]
+ },
+ "B37a": {
+  "v": [
+   "P09"
+  ],
+  "text": [
+   "date",
+   "Sept 2015 — first 11 million gallons; cap removed"
+  ]
+ },
+ "B38": {
+  "v": [
+   "X03"
+  ],
+  "text": [
+   "lower",
+   "$817 million: the third intake",
+   "Construction Equipment Guide (2015)"
+  ]
+ },
+ "B39": {
+  "v": [
+   "r:renders/remotion/ep003-b39-pull.mp4"
+  ]
+ },
+ "B40": {
+  "v": [
+   "r:renders/remotion/ep003-b40-station.mp4"
+  ]
+ },
+ "B40a": {
+  "v": [
+   "r:renders/remotion/ep003-b40a-shaft.mp4"
+  ]
+ },
+ "B40b": {
+  "v": [
+   "r:renders/remotion/ep003-b40b-reach.mp4"
+  ]
+ },
+ "B41": {
+  "v": [
+   "X03"
+  ],
+  "text": [
+   "lower",
+   "Estimate $650 million  ·  Final $522 million",
+   "SNWA"
+  ]
+ },
+ "B42": {
+  "v": [
+   "P12"
+  ],
+  "text": [
+   "lower",
+   "Capacity 900 million gal/day",
+   "Summer demand about 620 million"
+  ]
+ },
+ "B43": {
+  "v": [
+   "X02"
+  ],
+  "text": [
+   "date",
+   "Completed 2020 — switched on April 2022"
+  ]
+ },
+ "B44": {
+  "v": [
+   "S01",
+   "X02"
+  ],
+  "text": [
+   "date",
+   "April 2022"
+  ]
+ },
+ "B44a": {
+  "v": [
+   "X02"
+  ],
+  "text": [
+   "lower",
+   "SNWA: $1.5 billion",
+   "intake + pumping station"
+  ]
+ },
+ "B45": {
+  "v": [
+   "r:renders/remotion/ep003-b45-deadpool.mp4"
+  ]
+ },
+ "B46": {
+  "v": [
+   "r:renders/remotion/ep003-b46-below.mp4"
+  ]
+ },
+ "B47": {
+  "v": [
+   "X03"
+  ]
+ },
+ "B48": {
+  "v": [
+   "r:renders/remotion/ep003-b48-tradeoff.mp4"
+  ]
+ },
+ "B49": {
+  "v": [
+   "P13"
+  ],
+  "text": [
+   "lower",
+   "Illustration"
+  ]
+ },
+ "B50": {
+  "v": [
+   "X02"
+  ],
+  "text": [
+   "date",
+   "July 2022"
+  ]
+ },
+ "B50a": {
+  "v": [
+   "X02"
+  ],
+  "text": [
+   "lower",
+   "Yearly lows: 2021 1,064.97 · 2022 1,040.92 · 2023 1,046.03",
+   "2024 1,060.89 · 2025 1,054.14 (USBR)"
+  ]
+ },
+ "B51": {
+  "v": [
+   "X01"
+  ],
+  "text": [
+   "date",
+   "Aug 7, 2026 — 1,040.4 ft — a new record low (AP)"
+  ]
+ },
+ "B52": {
+  "v": [
+   "X02"
+  ],
+  "text": [
+   "lower",
+   "End of month 2026: May 1,050.00 · Jul 1,041.10",
+   "Aug 1,038.83 · Sep 1,037.80 (USBR)"
+  ]
+ },
+ "B52a": {
+  "v": [
+   "A01"
+  ],
+  "text": [
+   "lower",
+   "Jan 2026 1,065.37 → Sep 2026 1,037.80",
+   "USBR"
+  ]
+ },
+ "B52b": {
+  "v": [
+   "A01",
+   "P14"
+  ]
+ },
+ "B53": {
+  "v": [
+   "r:renders/remotion/ep003-b53-below1050.mp4"
+  ]
+ },
+ "B54": {
+  "v": [
+   "X01"
+  ],
+  "text": [
+   "lower",
+   "Nov 2026: 1,041 ft",
+   "about 17 ft lower than a year earlier"
+  ]
+ },
+ "B55": {
+  "v": [
+   "r:renders/remotion/ep003-b55-top.mp4"
+  ]
+ },
+ "B56": {
+  "v": [
+   "r:renders/remotion/ep003-b55-top.mp4@10.667"
+  ]
+ },
+ "B57": {
+  "v": [
+   "P12"
+  ],
+  "text": [
+   "lower",
+   "SNWA General Manager",
+   "Nov 2026 board meeting"
+  ]
+ },
+ "B57a": {
+  "v": [
+   "r:renders/remotion/ep003-b57a-layers.mp4"
+  ]
+ },
+ "B58": {
+  "v": [
+   "P10"
+  ],
+  "text": [
+   "lower",
+   "$20,855,984: maximum contract",
+   "Granite Construction"
+  ]
+ },
+ "B59": {
+  "v": [
+   "r:renders/remotion/ep003-b59-lower.mp4"
+  ]
+ },
+ "B60": {
+  "v": [
+   "P11"
+  ],
+  "text": [
+   "lower",
+   "Floating crane, robot submarines, divers",
+   "Illustration"
+  ]
+ },
+ "B61": {
+  "v": [
+   "X01"
+  ],
+  "text": [
+   "date",
+   "Jan 2028 — work begins · Apr 2028 — expected finish"
+  ]
+ },
+ "B61a": {
+  "v": [
+   "r:renders/remotion/ep003-b61a-before-after.mp4"
+  ]
+ },
+ "B62": {
+  "v": [
+   "P02"
+  ]
+ },
+ "B63": {
+  "v": [
+   "r:renders/remotion/ep003-b63-system.mp4"
+  ]
+ },
+ "B64": {
+  "v": [
+   "N02f"
+  ]
+ },
+ "B65": {
+  "v": [
+   "X02"
+  ]
+ },
+ "B65a": {
+  "v": [
+   "A03"
+  ],
+  "text": [
+   "lower",
+   "SNWA capital plan: 52 projects",
+   "about $2.55 billion, 25 deferred"
+  ]
+ },
+ "B65b": {
+  "v": [
+   "A03"
+  ]
+ },
+ "B66": {
+  "v": [
+   "r:renders/remotion/ep003-b66-three.mp4"
+  ]
+ },
+ "B67": {
+  "v": [
+   "X01"
+  ]
+ },
+ "B68": {
+  "v": [
+   "X01"
+  ],
+  "text": [
+   "title",
+   "THE LAST SHIFT"
+  ]
+ }
+}

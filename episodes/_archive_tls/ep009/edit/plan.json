@@ -1,0 +1,274 @@
+{
+ "B1": {
+  "v": [
+   "F01a",
+   "F01b",
+   "F01c"
+  ]
+ },
+ "B2": {
+  "v": [
+   "F01i",
+   "F01m"
+  ],
+  "ovl": [
+   "renders/remotion/ep009-b2-ovl.mov",
+   0.3
+  ]
+ },
+ "B3": {
+  "v": [
+   "F01n"
+  ]
+ },
+ "B4": {
+  "v": [
+   "r:renders/remotion/ep009-b4.mp4"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep009-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "V03a"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep009-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep009-b8.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep009-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep009-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep009-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "r:renders/remotion/ep009-b12.mp4"
+  ]
+ },
+ "B13": {
+  "v": [
+   "F01e",
+   "F01h"
+  ],
+  "text": [
+   "lower",
+   "2,800 ft centre span",
+   "two lanes, 26 ft wide"
+  ]
+ },
+ "B14": {
+  "v": [
+   "V01a"
+  ]
+ },
+ "B15": {
+  "v": [
+   "F01b"
+  ]
+ },
+ "B16": {
+  "v": [
+   "F01c",
+   "F01j"
+  ],
+  "ovl": [
+   "renders/remotion/ep009-b16-ovl.mov",
+   0.3
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep009-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "F01h",
+   "F01l"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep009-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep009-b20.mp4"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep009-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "N01",
+   "F01f"
+  ]
+ },
+ "B23": {
+  "v": [
+   "F01i"
+  ]
+ },
+ "B24": {
+  "v": [
+   "r:renders/remotion/ep009-b24.mp4"
+  ]
+ },
+ "B25": {
+  "v": [
+   "F01d",
+   "F01m"
+  ],
+  "ovl": [
+   "renders/remotion/ep009-b25-ovl.mov",
+   0.3
+  ]
+ },
+ "B26": {
+  "v": [
+   "F01k"
+  ]
+ },
+ "B27": {
+  "v": [
+   "F01l",
+   "F01g"
+  ]
+ },
+ "B28": {
+  "v": [
+   "F01n"
+  ],
+  "text": [
+   "date",
+   "11:02 A.M."
+  ]
+ },
+ "B29": {
+  "v": [
+   "F01n",
+   "F01o"
+  ],
+  "text": [
+   "date",
+   "11:08 A.M."
+  ]
+ },
+ "B30": {
+  "v": [
+   "F01q",
+   "F01p"
+  ]
+ },
+ "B31": {
+  "v": [
+   "r:renders/remotion/ep009-b31.mp4"
+  ]
+ },
+ "B32": {
+  "v": [
+   "r:renders/remotion/ep009-b32.mp4"
+  ]
+ },
+ "B33": {
+  "v": [
+   "r:renders/remotion/ep009-b33.mp4"
+  ]
+ },
+ "B34": {
+  "v": [
+   "F01o"
+  ]
+ },
+ "B35": {
+  "v": [
+   "F01p",
+   "F01q"
+  ],
+  "text": [
+   "lower",
+   "Salvage",
+   "7,000 tons of scrap, sold for $295,726"
+  ]
+ },
+ "B36": {
+  "v": [
+   "V02a",
+   "V02b"
+  ],
+  "ovl": [
+   "renders/remotion/ep009-subscribe-ovl.mov",
+   1.5
+  ]
+ },
+ "B37": {
+  "v": [
+   "r:renders/remotion/ep009-b37.mp4"
+  ]
+ },
+ "B38": {
+  "v": [
+   "V01b"
+  ],
+  "text": [
+   "lower",
+   "Opened 14 October 1950",
+   "$14,011,384"
+  ]
+ },
+ "B39": {
+  "v": [
+   "r:renders/remotion/ep009-b39.mp4"
+  ]
+ },
+ "B40": {
+  "v": [
+   "V03b"
+  ]
+ },
+ "B41": {
+  "v": [
+   "F01f"
+  ],
+  "text": [
+   "lower",
+   "National Register of Historic Places",
+   "1992"
+  ]
+ },
+ "B42": {
+  "v": [
+   "r:renders/remotion/ep009-b42.mp4"
+  ]
+ },
+ "B43": {
+  "v": [
+   "F01a"
+  ]
+ }
+}

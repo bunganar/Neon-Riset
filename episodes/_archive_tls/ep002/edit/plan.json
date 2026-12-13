@@ -1,0 +1,605 @@
+{
+ "B1": {
+  "v": [
+   "G01c",
+   "r:renders/remotion/ep002-b2-spillway.mp4"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep002-b2-spillway.mp4@5.10"
+  ]
+ },
+ "B3": {
+  "v": [
+   "P01"
+  ],
+  "text": [
+   "lower",
+   "Lake Powell",
+   "Glen Canyon Dam, Arizona"
+  ]
+ },
+ "B4": {
+  "v": [
+   "P03",
+   "P05"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep002-title.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "N01b",
+   "N01c"
+  ],
+  "text": [
+   "date",
+   "1957–1964"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep002-b7-height.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "N01f",
+   "N01g"
+  ],
+  "text": [
+   "lower",
+   "About 400,000 buckets of concrete",
+   "USBR"
+  ]
+ },
+ "B9": {
+  "v": [
+   "N01m",
+   "N01h"
+  ],
+  "text": [
+   "lower",
+   "8 generating units, 1,320 MW",
+   "USBR"
+  ]
+ },
+ "B10": {
+  "v": [
+   "P05",
+   "P02"
+  ],
+  "text": [
+   "lower",
+   "186 miles long",
+   "Lake Powell, USBR"
+  ]
+ },
+ "B10a": {
+  "v": [
+   "P03"
+  ],
+  "text": [
+   "lower",
+   "24.3 million acre-feet when full",
+   "560 ft deep at the dam, USBR"
+  ]
+ },
+ "B11": {
+  "v": [
+   "P02"
+  ],
+  "text": [
+   "date",
+   "1963–1980: 17 years to fill"
+  ]
+ },
+ "B12": {
+  "v": [
+   "r:renders/remotion/ep002-b12-spillway-route.mp4"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep002-b12-spillway-route.mp4@11.42"
+  ]
+ },
+ "B14": {
+  "v": [
+   "N01e",
+   "N01d"
+  ],
+  "text": [
+   "lower",
+   "Tunnels through the canyon walls",
+   "Operation Glen Canyon, 1961 (USIA)"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep002-b15-bend.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "P10",
+   "P11"
+  ],
+  "text": [
+   "lower",
+   "Cavitation",
+   "Illustration"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep002-b17-cavitation.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "S07"
+  ],
+  "text": [
+   "lower",
+   "Hoover Dam spillway tunnel",
+   "NARA 293918"
+  ]
+ },
+ "B19": {
+  "v": [
+   "N02d",
+   "N02a"
+  ],
+  "text": [
+   "lower",
+   "Hoover Dam",
+   "The Story of Hoover Dam (USBR)"
+  ]
+ },
+ "B20": {
+  "v": [
+   "P04"
+  ],
+  "text": [
+   "date",
+   "July 1980"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep002-warning.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "N01k"
+  ],
+  "text": [
+   "lower",
+   "Plan: an aeration slot",
+   "Archive: Operation Glen Canyon, 1961"
+  ]
+ },
+ "B23": {
+  "v": [
+   "P15"
+  ],
+  "text": [
+   "date",
+   "Spring 1983"
+  ]
+ },
+ "B24": {
+  "v": [
+   "P14"
+  ],
+  "text": [
+   "lower",
+   "Runoff: 180% of normal",
+   "USBR"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep002-inflow.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "P06",
+   "P08"
+  ],
+  "text": [
+   "lower",
+   "Left spillway: 20,000 cfs",
+   "USBR, 1984"
+  ]
+ },
+ "B27": {
+  "v": [
+   "S02"
+  ],
+  "text": [
+   "date",
+   "June 6, 1983"
+  ]
+ },
+ "B28": {
+  "v": [
+   "r:renders/remotion/ep002-b28-holes.mp4"
+  ]
+ },
+ "B29": {
+  "v": [
+   "P17"
+  ],
+  "text": [
+   "lower",
+   "Illustration",
+   "not Glen Canyon Dam"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep002-b30-gates.mp4"
+  ]
+ },
+ "B31": {
+  "v": [
+   "P12",
+   "S01"
+  ],
+  "text": [
+   "lower",
+   "Four-foot plywood flashboards",
+   "USBR"
+  ]
+ },
+ "B32": {
+  "v": [
+   "P06"
+  ],
+  "text": [
+   "date",
+   "June 8, 1983: both spillways needed"
+  ]
+ },
+ "B33": {
+  "v": [
+   "r:renders/remotion/ep002-b33-two-tunnels.mp4"
+  ]
+ },
+ "B34": {
+  "v": [
+   "r:renders/remotion/ep002-b33-two-tunnels.mp4@11.94"
+  ]
+ },
+ "B35": {
+  "v": [
+   "P09"
+  ],
+  "text": [
+   "lower",
+   "Illustration",
+   "not Glen Canyon Dam"
+  ]
+ },
+ "B36": {
+  "v": [
+   "P07"
+  ],
+  "text": [
+   "lower",
+   "June 16–23: 12,000 to 23,000 cfs",
+   "USBR, 1984"
+  ]
+ },
+ "B36a": {
+  "v": [
+   "N01k",
+   "N01h"
+  ],
+  "text": [
+   "lower",
+   "Decision: USBR, June 1983",
+   "Archive footage, 1961"
+  ]
+ },
+ "B37": {
+  "v": [
+   "r:renders/remotion/ep002-b37-steel.mp4"
+  ]
+ },
+ "B38": {
+  "v": [
+   "P02"
+  ],
+  "text": [
+   "lower",
+   "+1.3 million acre-feet of storage",
+   "USBR"
+  ]
+ },
+ "B39": {
+  "v": [
+   "P08",
+   "P06"
+  ],
+  "text": [
+   "date",
+   "June 27, 1983: inflow 111,500 cfs"
+  ]
+ },
+ "B40": {
+  "v": [
+   "S03"
+  ],
+  "text": [
+   "date",
+   "June 28, 1983"
+  ]
+ },
+ "B41": {
+  "v": [
+   "N01e"
+  ],
+  "text": [
+   "lower",
+   "“an ominous amber color”",
+   "USBR, 1984"
+  ]
+ },
+ "B42": {
+  "v": [
+   "r:renders/remotion/ep002-b42-rock.mp4"
+  ]
+ },
+ "B43": {
+  "v": [
+   "P17",
+   "P09"
+  ],
+  "text": [
+   "lower",
+   "Illustration",
+   "not Glen Canyon Dam"
+  ]
+ },
+ "B44": {
+  "v": [
+   "r:renders/remotion/ep002-b44-peak.mp4"
+  ]
+ },
+ "B45": {
+  "v": [
+   "G01b",
+   "G01d"
+  ],
+  "text": [
+   "lower",
+   "River outlet works and generators",
+   "NPS footage, 2018"
+  ]
+ },
+ "B46": {
+  "v": [
+   "P02"
+  ],
+  "text": [
+   "date",
+   "July 23, 1983: gates closed"
+  ]
+ },
+ "B47": {
+  "v": [
+   "N02f"
+  ],
+  "text": [
+   "lower",
+   "Tunnel work at Hoover Dam, 1930s",
+   "The Story of Hoover Dam (USBR)"
+  ]
+ },
+ "B48": {
+  "v": [
+   "N01d",
+   "N01g"
+  ],
+  "text": [
+   "lower",
+   "300 cubic yards of debris",
+   "USBR, 1984"
+  ]
+ },
+ "B49": {
+  "v": [
+   "r:renders/remotion/ep002-b49-hole.mp4"
+  ]
+ },
+ "B50": {
+  "v": [
+   "N01h"
+  ],
+  "text": [
+   "lower",
+   "Right tunnel: lining gone for 175 ft",
+   "USBR, 1984"
+  ]
+ },
+ "B51": {
+  "v": [
+   "r:renders/remotion/ep002-b51-aerator.mp4"
+  ]
+ },
+ "B52": {
+  "v": [
+   "N01k"
+  ],
+  "text": [
+   "lower",
+   "Reclamation engineers",
+   "Archive footage, 1961"
+  ]
+ },
+ "B53": {
+  "v": [
+   "S06"
+  ],
+  "text": [
+   "lower",
+   "Glen Canyon Dam release",
+   "USBR, 2012"
+  ]
+ },
+ "B54": {
+  "v": [
+   "P01",
+   "P04"
+  ],
+  "text": [
+   "lower",
+   "The fix worked",
+   "USBR"
+  ]
+ },
+ "B55": {
+  "v": [
+   "P03",
+   "P16"
+  ],
+  "text": [
+   "date",
+   "2000s–2026"
+  ]
+ },
+ "B56": {
+  "v": [
+   "r:renders/remotion/ep002-levels.mp4"
+  ]
+ },
+ "B57": {
+  "v": [
+   "r:renders/remotion/ep002-b57-levels.mp4"
+  ]
+ },
+ "B57a": {
+  "v": [
+   "r:renders/remotion/ep002-b57-levels.mp4@18.86"
+  ]
+ },
+ "B58": {
+  "v": [
+   "r:renders/remotion/ep002-b57-levels.mp4@39.80"
+  ]
+ },
+ "B58a": {
+  "v": [
+   "r:renders/remotion/ep002-b58a-capacity.mp4"
+  ]
+ },
+ "B59": {
+  "v": [
+   "G01a",
+   "G01c"
+  ],
+  "text": [
+   "lower",
+   "River outlet works",
+   "NPS footage, 2018"
+  ]
+ },
+ "B60": {
+  "v": [
+   "G01e"
+  ],
+  "text": [
+   "quote",
+   "“nothing to indicate the river outlet works were intended\nfor long-term water conveyance use at low reservoir water levels”",
+   "USBR decision memo, March 26, 2024"
+  ]
+ },
+ "B61": {
+  "v": [
+   "r:renders/remotion/ep002-b61-cavitation-steel.mp4"
+  ]
+ },
+ "B62": {
+  "v": [
+   "G01d",
+   "G01e"
+  ],
+  "text": [
+   "lower",
+   "1965: pitting at the pipe bends",
+   "USBR memo, 2024"
+  ]
+ },
+ "B63": {
+  "v": [
+   "G01e"
+  ],
+  "text": [
+   "date",
+   "April 20, 1965"
+  ]
+ },
+ "B64": {
+  "v": [
+   "N01k",
+   "G01b"
+  ],
+  "text": [
+   "lower",
+   "1:12 and 1:32 lab models",
+   "USBR memo, 2024"
+  ]
+ },
+ "B65": {
+  "v": [
+   "G01d"
+  ],
+  "text": [
+   "quote",
+   "“a major overhaul or replacement of the\nhollow-jet valves should be considered”",
+   "2023 inspection, quoted in the USBR memo (2024)"
+  ]
+ },
+ "B66": {
+  "v": [
+   "P04",
+   "P05"
+  ],
+  "text": [
+   "lower",
+   "Minimum projection: 3,523 ft by Sept. 2027",
+   "USBR, Nov. 2026"
+  ]
+ },
+ "B67": {
+  "v": [
+   "r:renders/remotion/ep002-b67-goal.mp4"
+  ]
+ },
+ "B68": {
+  "v": [
+   "S02",
+   "G01c"
+  ]
+ },
+ "B69": {
+  "v": [
+   "P08",
+   "P07"
+  ]
+ },
+ "B70": {
+  "v": [
+   "r:renders/remotion/ep002-end.mp4"
+  ]
+ }
+}

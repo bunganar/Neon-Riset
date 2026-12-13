@@ -1,0 +1,75 @@
+You might think this bridge fell because it was old and falling apart. The investigators found it was never strong enough at all.
+
+At about five past six on August first, two thousand seven, the main span of the I-35W bridge in Minneapolis fell a hundred and eight feet into the Mississippi. Thirteen people died. A hundred and forty-five were injured.
+
+It had been inspected more often than the rules required. It had been rated structurally deficient for sixteen years. Neither had anything to do with the collapse.
+
+What did was a steel plate half an inch thick, too weak from the day the bridge was designed.
+
+This is how it held for forty years, and why it stopped.
+
+The bridge carried Interstate thirty-five West across the Mississippi in the middle of Minneapolis. Nineteen hundred and seven feet long, eight lanes wide.
+
+It opened to traffic in nineteen sixty-seven. By two thousand four, about a hundred and forty-one thousand vehicles crossed it every day, more than twice the figure from nineteen seventy-six.
+
+Its main section was a steel deck truss. Where the members of a truss meet, they are joined by steel plates riveted and bolted on either side. Those are gusset plates.
+
+The design followed the national specifications of nineteen sixty-one. It had one weakness the NTSB would later underline: the truss had no backup path for the load.
+
+In the report's words, the deck truss was non-load-path-redundant. Once one critical joint failed, total collapse was likely.
+
+Over forty years, the bridge got heavier.
+
+In nineteen seventy-seven, to protect the deck's steel from road salt, a layer of concrete was added. It made the bridge more than three million pounds heavier, thirteen point four percent. In nineteen ninety-eight, new barriers and railings added another one point one three million.
+
+Load ratings checked the bridge's members. Like most bridge owners, they left out the gusset plates. The computer programs commonly used for load ratings did not include them.
+
+Photographs taken in nineteen ninety-nine by university researchers, and in two thousand three by a consulting firm, show the gusset plates at one joint, called U10, visibly bowed.
+
+Neither study made note of it. No inspection report recorded it. Gusset plates were generally thought to be designed more conservatively than the rest of a truss.
+
+The NTSB's view, afterward: distortion such as bowing is a sign of an out-of-design condition, and it should get further engineering analysis.
+
+In May two thousand seven, state teams inspected half of the bridge's critical members for cracks. A meeting to discuss the results was set for August twentieth.
+
+On August first, four of the eight lanes were closed for resurfacing. A concrete pour was set to begin around seven in the evening.
+
+By two thirty the materials were in place in the two closed inside lanes: three hundred and eighty-three thousand pounds of sand and gravel, plus construction vehicles and equipment. Almost five hundred and seventy-nine thousand pounds, on the center span.
+
+The NTSB later broke down the force in one diagonal at U10. The original bridge: about seventy-three percent. The nineteen seventy-seven concrete: thirteen. The construction load: about eleven, though it was only about three percent of the bridge's weight. It was concentrated in one place.
+
+At about five past six, the upper end of that diagonal shifted sideways, and the gusset plates at U10 failed.
+
+A security camera at the lock and dam just west of the bridge recorded part of what followed. The center span separated from the rest of the bridge and fell into the river.
+
+About a thousand feet of deck truss came down. A hundred and eleven vehicles were on it.
+
+Navy divers joined the search in the river. The NTSB found the emergency response timely and appropriate.
+
+Then the investigators had to work out which piece had failed first.
+
+The answer was in the plates. At U10 they were half an inch thick. Their unsupported edge was thirty inches long. Under the specifications of the time, anything over twenty-four inches needed a stiffener.
+
+Investigators checked the original drawings. The plates had been made and installed exactly as designed.
+
+And as designed, the plates at three sets of joints provided about half of the resistance the design loads required.
+
+Because the plates matched the plans, the NTSB concluded, the inadequate capacity had to have been the result of an error by the bridge design firm. The firm knew how to do the calculations. Not all of them were done.
+
+Federal and state reviewers did not check the gusset plates in that detail. It was not standard practice to do so.
+
+The NTSB also listed what did not cause the collapse. Corrosion on other plates. Cracks. Temperature. Shifting piers. And the conditions behind that structurally deficient rating.
+
+Inspections, however frequent, would not have been expected to find a design error.
+
+The probable cause: the inadequate load capacity of the U10 gusset plates, due to a design error. They failed under the weight added by earlier work, and the traffic and construction loads that day.
+
+Contributing: inadequate design review by federal and state officials, and the common practice of paying little attention to gusset plates in inspections, and leaving them out of load ratings.
+
+Had the plates been designed to the specifications, the board found, they would have carried these loads, and the accident would not have occurred.
+
+The board adopted its report on November fourteenth, two thousand eight. Its recommendations: put gusset plates in load ratings, check them for bowing, and use better tools to measure them.
+
+Plates drawn too thin. Plans approved without checking them. A heavier deck. Bowing photographed, and not flagged. A load parked on the center span.
+
+The plates were half an inch thick in nineteen sixty-seven. They held for forty years, until the margin ran out.
