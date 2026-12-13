@@ -187,3 +187,19 @@ folder `TheLastShift`). Never use the "Zandy Tampan" Drive account for this proj
 | Stills on screen longer than 6 s | One still for a whole long beat | `[STILL: S04+D01b]`: the still shares the beat with a clip (script_to_edit splits the time) |
 | Two Drive connectors attached | Owner's second account | Use only "Google Drive" (folder `TheLastShift`), never the "Zandy Tampan" one |
 | Whisper `CHECK` lines in `vo/check.md` | Mostly number formatting or homophones (Landes/Landis) | Listen only to real mispronunciations (e.g. ep004 #35 "Des Plaines" heard as "Day Plains"); fix spelling in `tts.txt`, then `TTS_ONLY = [n]` with `EPISODE` |
+| Colab disables **Run all** ("shared for writing with more than one user") | Notebook or its parent folder inherited write access from another Google account (e.g. `timsedekah99@gmail.com`) | Keep notebooks ONLY in a 100% private single-owner folder (`My Drive/Neon Riset/notebooks`, ID `1hWuHvJ6FIJSdHsewXV50ZC65liqakexV`, owner `imbroanas@gmail.com`, zero other editors) and upload fresh copies owned by `imbroanas@gmail.com` |
+
+---
+
+## 8. Neon-Riset / Theory Deep environment memory (2026-12-13)
+
+- **GitHub repo:** `bunganar/Neon-Riset`, work branch `ep/003-jnsups`.
+- **Google Drive folder (STRICT):** ONLY use the owner's personal folder **`My Drive/Neon Riset`** (ID `1NWmPQA9cbRsKKFouPPXL93kxH3pbhgup`, Owner: `imbroanas@gmail.com`). NEVER use the shared lowercase folder `neon riset` (`1QkYTQcQR3-tvNHWV0ablImRZgImTQh6c`, `timsedekah99@gmail.com`).
+- **Colab `ROOT`:** Strictly `/content/drive/MyDrive/Neon Riset` (pinned in `tools/make_notebooks.py`).
+- **Private Colab notebooks folder (single-owner, Run all enabled):** `My Drive/Neon Riset/notebooks` (ID `1hWuHvJ6FIJSdHsewXV50ZC65liqakexV`, ONLY `imbroanas@gmail.com`):
+  - `A_gpu_tts.ipynb`: `1BvoXyZitnsYZwAhjCacVX0HJGO25KBOt`
+  - `B_cpu_video.ipynb`: `1lFkNTnqMkiYMovzNS3RRnXeCtgyW8HLG`
+  - Always use `gdrive mutate update` on these IDs (never upload into `notebooks_OLD_shared`).
+- **Code snapshot on Drive:** `My Drive/Neon Riset/code/code.zip` (ID `1vvbEbUjKh8w8oczMiebLyS3-dyGBPSBY`).
+- **Batch status (Theory Deep `@theorydeep`):** Batch 1 (`ep001`–`ep005`) and Batch 2 (`ep006`–`ep010`) are Colab-ready in git (`ep/003-jnsups`) and `code.zip`.
+
