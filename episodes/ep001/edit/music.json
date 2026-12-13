@@ -1,7 +1,27 @@
 [
-  {"from": "B1", "track": "M01"},
-  {"from": "B3", "track": "M02"},
-  {"from": "B10", "track": "M03"},
-  {"from": "B18", "track": "M04"},
-  {"from": "B23", "track": "M05"}
+  {
+    "from": "B1",
+    "file": "music/M01.mp3",
+    "db": -10
+  },
+  {
+    "from": "B3",
+    "file": "music/M02.mp3",
+    "db": -10
+  },
+  {
+    "from": "B10",
+    "file": "music/M03.mp3",
+    "db": -10
+  },
+  {
+    "from": "B18",
+    "file": "music/M04.mp3",
+    "db": -10
+  },
+  {
+    "from": "B23",
+    "file": "music/M05.mp3",
+    "db": -10
+  }
 ]

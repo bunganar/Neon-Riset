@@ -1,5 +1,17 @@
 [
-  {"from": "B1", "track": "M01"},
-  {"from": "B6", "track": "M02"},
-  {"from": "B9", "track": "M03"}
+  {
+    "from": "B1",
+    "file": "music/M01.mp3",
+    "db": -10
+  },
+  {
+    "from": "B6",
+    "file": "music/M02.mp3",
+    "db": -10
+  },
+  {
+    "from": "B9",
+    "file": "music/M03.mp3",
+    "db": -10
+  }
 ]

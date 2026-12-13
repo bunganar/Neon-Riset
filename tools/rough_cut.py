@@ -272,7 +272,8 @@ def main():
             t0 = starts[c["from"]]
             t1 = starts[cues[i + 1]["from"]] + 3.0 if i + 1 < len(cues) else total
             d = t1 - t0
-            args += ["-stream_loop", "-1", "-i", str(EP / c["file"])]
+            mfile = c.get("file") or f"music/{c['track']}.mp3"
+            args += ["-stream_loop", "-1", "-i", str(EP / mfile)]
             ch.append(f"[{i + 1}:a]atrim=duration={d:.3f},asetpts=PTS-STARTPTS,aresample=48000,"
                       f"aformat=channel_layouts=stereo,volume={c.get('db', -22)}dB,"
                       f"afade=t=in:d=3,afade=t=out:st={d - 3:.3f}:d=3,adelay={int(t0 * 1000)}:all=1[m{i}]")
