@@ -1,0 +1,23 @@
+You do everything the security manual tells you to do: you install the official software update, digitally signed by a trusted vendor — and that update quietly opens your network to foreign intelligence. On December thirteenth, twenty twenty, Washington realized the update itself was the weapon.
+
+That night, the Cybersecurity and Infrastructure Security Agency issued Emergency Directive twenty-one-zero-one, ordering federal civilian agencies to power down SolarWinds Orion servers immediately. It was one of the stealthiest software supply-chain intrusions ever uncovered.
+
+SolarWinds Orion was not obscure software. It was a network-monitoring platform trusted by major corporations and United States government departments to keep an eye on their internal infrastructure. Because it monitored everything, it needed deep visibility across the network.
+
+According to CISA and FBI advisories, during the spring and summer of twenty twenty, intruders compromised SolarWinds' software build process and inserted malicious code known as SUNBURST into legitimate Orion updates. Because the updates carried SolarWinds' own valid digital signature, antivirus tools and administrators waved them straight through the front door.
+
+Once installed, the backdoor did not immediately make noise. It blended into normal network traffic, waiting silently while operators cherry-picked only their highest-value targets for follow-on espionage.
+
+After the compromise came to light in December twenty twenty, federal defenders raced to map the footprint. On April fifteenth, twenty twenty-one, the United States government formally attributed the SolarWinds Orion campaign to Russia's Foreign Intelligence Service, the SVR, joined in technical advisories by the United Kingdom's National Cyber Security Centre.
+
+CISA's technical reports revealed a chilling second act. Inside select victim networks, operatives did not stop at local servers. By stealing cryptographic token-signing certificates from Active Directory Federation Services — a technique defenders called Golden SAML — they forged trusted identity tokens and moved laterally into cloud email systems, bypassing multi-factor authentication altogether.
+
+In response, CISA issued unprecedented eviction guidance, warning agencies that simply patching Orion was not enough: compromised networks had to assume their identity infrastructure itself had been undermined.
+
+The fallout did not end with technical cleanup. In twenty twenty-three, the Securities and Exchange Commission filed a landmark civil lawsuit against SolarWinds and its Chief Information Security Officer, Timothy Brown, alleging misleading cybersecurity disclosures — sending shockwaves through boardrooms and security teams worldwide.
+
+Yet the legal battle ended with an abrupt turn. On November twentieth, twenty twenty-five, following a joint stipulation, the SEC agreed to voluntarily dismiss its remaining claims against SolarWinds and Timothy Brown with prejudice — closing one of the most closely watched corporate cybersecurity cases in American history.
+
+SolarWinds rewrote the rules of modern defense. As CISA and the FBI concluded, perimeter walls can no longer protect organizations when trust itself is weaponized. Zero-trust architectures, software bills of materials, and continuous identity monitoring became the new baseline.
+
+SolarWinds showed how an elite intelligence service could bypass defenses through a signed update. Three years earlier, a credit bureau holding the personal records of nearly half of America had fallen to something far simpler — a publicly known software flaw left unpatched for months.

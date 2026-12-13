@@ -1,0 +1,74 @@
+{
+ "B1": {
+  "v": [
+   "A01a"
+  ],
+  "text": [
+   "date",
+   "NOVEMBER 2, 1988"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep010-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep010-b3.mp4"
+  ],
+  "ovl": [
+   "renders/remotion/ep010-subscribe-ovl.mov",
+   0.5
+  ]
+ },
+ "B4": {
+  "v": [
+   "A01b"
+  ],
+  "text": [
+   "lower",
+   "1988",
+   "Early ARPANET & University Unix Systems"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep010-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "r:renders/remotion/ep010-b6.mp4"
+  ]
+ },
+ "B7": {
+  "v": [
+   "V01a"
+  ]
+ },
+ "B8": {
+  "v": [
+   "V02a"
+  ],
+  "text": [
+   "date",
+   "MARCH 7, 1991 · 928 F.2d 504 (2d Cir.)"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep010-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep010-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "N01a"
+  ]
+ }
+}

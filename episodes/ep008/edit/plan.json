@@ -1,0 +1,83 @@
+{
+ "B1": {
+  "v": [
+   "D01a"
+  ],
+  "text": [
+   "date",
+   "DECEMBER 13, 2020"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep008-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep008-b3.mp4"
+  ],
+  "ovl": [
+   "renders/remotion/ep008-subscribe-ovl.mov",
+   0.5
+  ]
+ },
+ "B4": {
+  "v": [
+   "D02a"
+  ],
+  "text": [
+   "lower",
+   "Spring 2020",
+   "Poisoned Orion Updates Distributed"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep008-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "N01a"
+  ],
+  "text": [
+   "date",
+   "APRIL 15, 2021 · U.S. & UK ATTRIBUTION"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep008-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "D01b"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep008-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "V01a"
+  ],
+  "text": [
+   "date",
+   "NOVEMBER 20, 2025"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep008-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "D02b"
+  ]
+ }
+}

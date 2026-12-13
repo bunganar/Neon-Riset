@@ -1,0 +1,78 @@
+{
+ "B1": {
+  "v": [
+   "D01a"
+  ],
+  "text": [
+   "date",
+   "MARCH 7, 2017"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep009-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep009-b3.mp4"
+  ],
+  "ovl": [
+   "renders/remotion/ep009-subscribe-ovl.mov",
+   0.5
+  ]
+ },
+ "B4": {
+  "v": [
+   "V01a"
+  ],
+  "text": [
+   "lower",
+   "March 9, 2017",
+   "48-Hour Patch Directive"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep009-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "D02a"
+  ],
+  "text": [
+   "date",
+   "MAY–JULY 2017 · 76 DAYS INSIDE"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep009-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep009-b8.mp4"
+  ]
+ },
+ "B9": {
+  "v": [
+   "F01a"
+  ],
+  "text": [
+   "date",
+   "FEBRUARY 10, 2020 · DOJ INDICTMENT"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep009-b10.mp4"
+  ]
+ },
+ "B11": {
+  "v": [
+   "A01a"
+  ]
+ }
+}

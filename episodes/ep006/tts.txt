@@ -1,0 +1,25 @@
+You wake up, open the most feared extortion website on the dark web, and instead of stolen corporate secrets, you see the badges of eleven nations staring back at you. In February twenty twenty-four, law enforcement did not just shut down LockBit — they hijacked its own stage.
+
+For four years, LockBit operated like a Silicon Valley software company for digital extortion, linked by United States prosecutors to more than two thousand five hundred victims and over half a billion dollars in ransom payments. Then, in a single coordinated morning, Operation Cronos flipped the switch.
+
+To understand why Operation Cronos mattered, you have to understand how modern ransomware works. LockBit was not a lone hacker in a basement. According to United States Department of Justice filings, it operated as a ransomware-as-a-service franchise.
+
+Core developers built the encryption software, maintained the payment portals, and ran a dark-web leak site where victims were shamed if they refused to pay. Independent affiliates then leased those tools, broke into hospitals, factories, and city governments, and split the extortion proceeds with the platform's operators.
+
+That franchise structure allowed LockBit to scale faster than any traditional cybercrime gang. By twenty twenty-three, joint advisories from CISA and the FBI identified LockBit as the most widely deployed ransomware strain in the world.
+
+Behind the scenes, an eleven-nation task force led by the United Kingdom's National Crime Agency, the FBI, and Europol had spent months quietly mapping LockBit's hidden infrastructure. In February twenty twenty-four, they moved all at once.
+
+Investigators seized LockBit's primary dark-web leak sites, captured its administrative control panels, and froze cryptocurrency accounts tied to affiliates. Instead of a blank error page, authorities replaced the extortion portal with countdown tiles mocking the group's own tactics — and began delivering free decryption assistance to victims who had refused to pay.
+
+On February twentieth, twenty twenty-four, the Department of Justice also unsealed indictments in the District of New Jersey charging two Russian nationals, Artur Sungatov and Ivan Kondratyev, with deploying LockBit against American businesses. Both men were presumed innocent unless proven guilty in court, but the message was unmistakable: anonymity on the dark web had limits.
+
+The biggest blow landed three months later. On May seventh, twenty twenty-four, federal prosecutors unsealed a twenty-six-count indictment naming Russian national Dmitry Khoroshev as the alleged creator and administrator behind the persona known as LockBitSupp.
+
+On the same day, the United States Treasury Department, the United Kingdom, and Australia imposed coordinated financial sanctions on Khoroshev, while the State Department offered a reward of up to ten million dollars for information leading to his capture. As the Department of Justice emphasized, an indictment is an allegation, and Khoroshev remains a fugitive presumed innocent unless proven guilty in a court of law.
+
+With Khoroshev charged, a total of six alleged LockBit members had been federally indicted in the United States between twenty twenty-two and twenty twenty-four. Prosecutors had dismantled not just servers, but the reputation of invincibility that kept affiliates loyal.
+
+Yet LockBit also exposed the hardest truth of cybercrime enforcement. Within days of Operation Cronos, operators spun up backup mirrors and attempted to rebrand. When key administrators live beyond extradition treaties, taking down servers slows the machine — it rarely ends the threat overnight.
+
+Operation Cronos proved that international coalitions can shatter criminal trust and hand victims their files back. Yet in the very same week LockBit's servers fell, another ransomware group quietly triggered the largest healthcare cyber crisis in American history — paralyzing pharmacies and hospitals nationwide from a single server without multi-factor authentication.

@@ -1,0 +1,89 @@
+{
+ "B1": {
+  "v": [
+   "F01a"
+  ],
+  "text": [
+   "date",
+   "FEBRUARY 2024"
+  ]
+ },
+ "B2": {
+  "v": [
+   "r:renders/remotion/ep006-b2.mp4"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep006-b3.mp4"
+  ],
+  "ovl": [
+   "renders/remotion/ep006-subscribe-ovl.mov",
+   0.5
+  ]
+ },
+ "B4": {
+  "v": [
+   "D01a"
+  ],
+  "text": [
+   "lower",
+   "Ransomware-as-a-Service",
+   "Affiliate Model"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep006-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "V01a"
+  ],
+  "text": [
+   "date",
+   "FEBRUARY 20, 2024 · OPERATION CRONOS"
+  ]
+ },
+ "B7": {
+  "v": [
+   "r:renders/remotion/ep006-b7.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "D02a"
+  ]
+ },
+ "B9": {
+  "v": [
+   "r:renders/remotion/ep006-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "F02a"
+  ],
+  "text": [
+   "lower",
+   "DOJ / Treasury / UK / Australia",
+   "Coordinated Sanctions"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep006-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "r:renders/remotion/ep006-b12.mp4"
+  ]
+ },
+ "B13": {
+  "v": [
+   "F01b"
+  ]
+ }
+}

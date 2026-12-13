@@ -9,7 +9,6 @@ import React, { useMemo } from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
-import * as THREE from "three";
 import { Finish, Source, clamp, ease } from "./look";
 import { H, W, theme } from "../theme";
 

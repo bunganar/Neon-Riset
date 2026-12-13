@@ -1,0 +1,32 @@
+# EP007 — Footage & Music Sources (Rights Clearance Log)
+
+Rules: `niche/NICHE.md`. US Federal Public Domain (17 U.S.C. § 105) + Pexels commercial free + CC BY 4.0 music.
+
+## Video
+
+| ID | Content | URL | Licence | Beats |
+|---|---|---|---|---|
+| F01 | FBI Operation Winter SHIELD — Securing Healthcare (`hqopwshealthcarefraud.mp4`) | https://www.fbi.gov/video-repository/hqopwshealthcarefraud.mp4/view | Public Domain (US Federal, FBI) | B4 |
+| D01 | National Guard Cyberspace Operations B-Roll (DVIDS 860773) | https://www.dvidshub.net/video/860773/national-guard-cyberspace-operations-b-roll-stringer | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B9 |
+| D02 | AFCYBER 33rd Network Warfare Squadron B-Roll (DVIDS 666810) | https://www.dvidshub.net/video/666810/afcyber-b-roll-package | Public Domain (DVIDS — DoW non-endorsement disclaimer required) | B12 |
+| V01 | Hospital Medical Monitor & Corridors B-Roll (Pexels 6130124) | https://www.pexels.com/video/medical-monitor-measuring-the-heart-rate-6130124/ | Pexels License (Free commercial use) | B1, B6 |
+
+## Cuts
+
+| Clip | Source | Start | Length | Beats |
+|---|---|---|---|---|
+| V01a | V01 | 0 | 20 | B1 |
+| V01b | V01 | 20 | 25 | B6 |
+| F01a | F01 | 5 | 25 | B4 |
+| D01a | D01 | 15 | 25 | B9 |
+| D02a | D02 | 20 | 25 | B12 |
+
+## Music
+
+Kevin MacLeod (incompetech.com), CC BY 4.0.
+
+| ID | Cue | Track | URL |
+|---|---|---|---|
+| M01 | from B1 | Lightless Dawn | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3 |
+| M02 | from B6 | Heavy Heart | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heavy%20Heart.mp3 |
+| M03 | from B10 | Echoes of Time | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3 |

@@ -1,0 +1,21 @@
+You never signed up to be their customer, yet they held your name, your date of birth, and your Social Security number — and for seventy-six days, intruders walked out with it while the alarm was broken. In twenty seventeen, one unpatched portal exposed nearly half the United States.
+
+When Congress finished investigating the Equifax breach, lawmakers summed up the disaster in two blunt words: entirely preventable.
+
+On March seventh, twenty seventeen, a critical vulnerability in Apache Struts web software was publicly disclosed. Two days later, Equifax's own security team emailed an urgent alert to more than four hundred employees, ordering anyone running Apache Struts to apply the patch within forty-eight hours.
+
+Yet Equifax did not have a complete inventory of where that software lived. An automated scan failed to catch the company's legacy online dispute portal, known as ACIS. The forty-eight-hour window passed. Weeks turned into months. The door stayed wide open.
+
+Worse still, Equifax's network visibility was blind. According to the December twenty eighteen House Oversight Committee report, the company had allowed more than three hundred security certificates to expire — including seventy-nine certificates responsible for inspecting encrypted traffic across business-critical domains.
+
+Between May and July twenty seventeen, intruders exploited the unpatched dispute portal and pivoted deep into Equifax's internal environment. According to the Federal Trade Commission's complaint, weak network segmentation and administrative passwords stored in unprotected plain-text files let the attackers reach dozens of sensitive databases.
+
+Only when Equifax finally renewed an expired certificate in late July twenty seventeen did security staff spot suspicious encrypted traffic leaving the building. By then, forensic analysts found that roughly one hundred forty-seven million names and dates of birth, one hundred forty-five million Social Security numbers, and two hundred nine thousand payment card numbers had been stolen.
+
+The public announcement in September twenty seventeen triggered congressional hearings, executive departures, and regulatory action. In July twenty nineteen, Equifax agreed to pay at least five hundred seventy-five million dollars — and up to seven hundred million — to settle with the FTC, the Consumer Financial Protection Bureau, and fifty states and territories, alongside mandatory board-certified security oversight.
+
+Then came a dramatic twist. Unlike typical credit-card thieves, the stolen Equifax data never surfaced for sale on dark-web markets. On February tenth, twenty twenty, the Department of Justice unsealed a federal indictment in Atlanta charging four alleged members of China's People's Liberation Army — Wu Zhiyong, Wang Qian, Xu Ke, and Liu Lei — with computer fraud, economic espionage, and wire fraud. All four defendants remain presumed innocent unless proven guilty in a court of law.
+
+Equifax became the textbook case study in cybersecurity governance: you cannot patch what you do not inventory, you cannot monitor traffic with expired certificates, and basic hygiene failures can turn a routine bug into a national intelligence loss.
+
+Long before billion-dollar settlements and nation-state indictments, the entire field of computer crime law was forged by a single night in November nineteen eighty-eight — when a twenty-three-year-old graduate student released a tiny self-replicating program that accidentally brought the early Internet to its knees.
