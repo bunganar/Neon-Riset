@@ -213,12 +213,18 @@ if QUEUE:
         rem = WORK / "remotion"; cache = R / "_cache/node" / "node_modules.tar"
         lock = (rem / "package-lock.json").read_bytes() if (rem / "package-lock.json").exists() else b""
         stamp = cache.with_suffix(".lock")
+        cache_ok = False
         if cache.exists() and stamp.exists() and stamp.read_bytes() == lock:
-            subprocess.run(["tar", "-xf", str(cache), "-C", str(rem)], check=True)
-        else:
+            cache_ok = subprocess.run(["tar", "-xf", str(cache), "-C", str(rem)]).returncode == 0
+            if not cache_ok:
+                shutil.rmtree(rem / "node_modules", ignore_errors=True)
+                cache.unlink(missing_ok=True); stamp.unlink(missing_ok=True)
+        if not cache_ok:
             sh("npm install", ["npm", "ci", "--no-audit", "--no-fund"], cwd=rem)
             cache.parent.mkdir(parents=True, exist_ok=True)
-            subprocess.run(["tar", "-cf", str(cache), "node_modules"], cwd=rem, check=True); stamp.write_bytes(lock)
+            tmp_tar = cache.with_suffix(".tar.part")
+            subprocess.run(["tar", "-cf", str(tmp_tar), "node_modules"], cwd=rem, check=True)
+            tmp_tar.rename(cache); stamp.write_bytes(lock)
         if GL == "auto":
             GL = "angle-egl" if subprocess.run("nvidia-smi", shell=True, capture_output=True).returncode == 0 else "swangle"
         if GL == "angle-egl":   # Chrome on the T4: NVIDIA EGL from Colab's driver libraries (worked in C_gpu_render_test)

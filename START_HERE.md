@@ -192,6 +192,7 @@ folder `TheLastShift`). Never use the "Zandy Tampan" Drive account for this proj
 | `footage prep` fails (`moov atom not found`) | Mid-download connection drop saved truncated `.mp4` (e.g. `F01.mp4` 929 KB of 19.2 MB) | `download_footage.py` checks `Content-Length` and retries up to 3x before renaming `.part` to final `.mp4` |
 | `remotion` hangs on T4 (`TimeoutError: 303000ms exceeded`) | Two parallel WebGL Chrome tabs (`REMOTION_CONCURRENCY=2`) deadlocked NVIDIA EGL (`angle-egl`) | `remotion/render_folder.mjs` pins `concurrency = 1` for `angle-egl` + auto-retries once with `swangle` fallback |
 | `video` (`rough_cut.py`) fails (`KeyError: 'file'`) | `edit/music.json` used `"track": "M01"` instead of `"file": "music/M01.mp3"` | `rough_cut.py` accepts both `"file"` and `"track"`; normalized `ep001`–`ep010` `edit/music.json` to `{"from", "file", "db"}` |
+| `setup` fails (`tar -xf _cache/node/node_modules.tar` exit status 2) | Previous interrupted Colab session left a truncated/corrupt `node_modules.tar` on Drive | `make_notebooks.py` auto-deletes corrupt `node_modules.tar` and falls back to `npm ci`, writing cache atomically via `.tar.part` -> rename |
 
 ---
 
