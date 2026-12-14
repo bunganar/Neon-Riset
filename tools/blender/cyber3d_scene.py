@@ -91,8 +91,10 @@ def setup_scene(frames, samples, out_prefix):
                     d.use = (d.type == dev_type)
                 s.cycles.device = "GPU"
                 if dev_type == "OPTIX":
+                    # Colab T4 containers can run OptiX raytracing but lack the OptiX denoiser runtime;
+                    # OpenImageDenoise avoids "Failed to create OptiX denoiser" while keeping GPU speed.
                     try:
-                        s.cycles.denoiser = "OPTIX"
+                        s.cycles.denoiser = "OPENIMAGEDENOISE"
                     except Exception:
                         pass
                 print(f"BLENDER_GPU: {dev_type} {[d.name for d in gpus]}")
@@ -450,7 +452,18 @@ def main():
     else:
         build_network(frames, accent_rgba, kill_switch)
 
-    bpy.ops.render.render(animation=True)
+    try:
+        bpy.ops.render.render(animation=True)
+    except RuntimeError as exc:
+        if "denoiser" not in str(exc).lower():
+            raise
+        print(f"BLENDER_DENOISER_FALLBACK: {exc}; switching to OPENIMAGEDENOISE")
+        s = bpy.context.scene
+        try:
+            s.cycles.denoiser = "OPENIMAGEDENOISE"
+        except Exception:
+            s.cycles.use_denoising = False
+        bpy.ops.render.render(animation=True)
 
 
 if __name__ == "__main__":
