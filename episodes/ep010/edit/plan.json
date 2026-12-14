@@ -5,7 +5,7 @@
   ],
   "text": [
    "date",
-   "NOVEMBER 2, 1988"
+   "NOVEMBER 2, 1988 · 8:30 PM"
   ]
  },
  "B2": {
@@ -28,8 +28,8 @@
   ],
   "text": [
    "lower",
-   "1988",
-   "Early ARPANET & University Unix Systems"
+   "ARPANET & Early Internet",
+   "~60,000 Connected Hosts"
   ]
  },
  "B5": {
@@ -39,21 +39,17 @@
  },
  "B6": {
   "v": [
-   "r:renders/remotion/ep010-b6.mp4"
+   "V01a"
   ]
  },
  "B7": {
   "v": [
-   "V01a"
+   "r:renders/remotion/ep010-b7.mp4"
   ]
  },
  "B8": {
   "v": [
-   "V02a"
-  ],
-  "text": [
-   "date",
-   "MARCH 7, 1991 · 928 F.2d 504 (2d Cir.)"
+   "A01c"
   ]
  },
  "B9": {
@@ -63,12 +59,116 @@
  },
  "B10": {
   "v": [
-   "r:renders/remotion/ep010-b10.mp4"
+   "V01b"
   ]
  },
  "B11": {
   "v": [
+   "r:renders/remotion/ep010-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "A01d"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep010-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
    "N01a"
+  ],
+  "text": [
+   "lower",
+   "November 1988",
+   "DARPA Establishes CERT"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep010-b15.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "V01c"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep010-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "V02a"
+  ],
+  "text": [
+   "date",
+   "1989–1990 · N.D. NEW YORK"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep010-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "V02b"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep010-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "V01d"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep010-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "A01e"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep010-b25.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "N01b"
+  ]
+ },
+ "B27": {
+  "v": [
+   "r:renders/remotion/ep010-b27.mp4"
+  ]
+ },
+ "B28": {
+  "v": [
+   "V01e"
+  ]
+ },
+ "B29": {
+  "v": [
+   "D01a"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep010-b30.mp4"
   ]
  }
 }

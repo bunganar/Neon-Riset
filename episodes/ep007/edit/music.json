@@ -5,13 +5,23 @@
     "db": -10
   },
   {
-    "from": "B6",
+    "from": "B7",
     "file": "music/M02.mp3",
     "db": -10
   },
   {
-    "from": "B10",
+    "from": "B13",
     "file": "music/M03.mp3",
+    "db": -10
+  },
+  {
+    "from": "B20",
+    "file": "music/M04.mp3",
+    "db": -10
+  },
+  {
+    "from": "B27",
+    "file": "music/M05.mp3",
     "db": -10
   }
 ]

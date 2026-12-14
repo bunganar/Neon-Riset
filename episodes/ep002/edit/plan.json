@@ -5,7 +5,7 @@
   ],
   "text": [
    "date",
-   "MAY 7, 2021"
+   "MAY 7, 2021 · 5:00 AM"
   ]
  },
  "B2": {
@@ -28,8 +28,8 @@
   ],
   "text": [
    "lower",
-   "Colonial Pipeline",
-   "100+ Million Gallons / Day"
+   "Houston, Texas to Linden, New Jersey",
+   "5,500 Miles"
   ]
  },
  "B5": {
@@ -50,11 +50,6 @@
  "B8": {
   "v": [
    "D01b"
-  ],
-  "text": [
-   "lower",
-   "May 7, 2021",
-   "Pipeline Halted"
   ]
  },
  "B9": {
@@ -74,16 +69,12 @@
  },
  "B12": {
   "v": [
-   "D02b"
+   "D03a"
   ]
  },
  "B13": {
   "v": [
-   "F01a"
-  ],
-  "text": [
-   "date",
-   "JUNE 7, 2021 · 63.7 BITCOIN SEIZED"
+   "V01c"
   ]
  },
  "B14": {
@@ -93,12 +84,7 @@
  },
  "B15": {
   "v": [
-   "r:renders/remotion/ep002-b15.mp4"
-  ],
-  "text": [
-   "quote",
-   "We will follow the money and deprive cybercriminals of their illicit proceeds.",
-   "DOJ"
+   "D02b"
   ]
  },
  "B16": {
@@ -108,7 +94,86 @@
  },
  "B17": {
   "v": [
-   "D03a"
+   "F01a"
+  ],
+  "text": [
+   "lower",
+   "FBI Public Attribution",
+   "DarkSide RaaS"
+  ]
+ },
+ "B18": {
+  "v": [
+   "r:renders/remotion/ep002-b18.mp4"
+  ]
+ },
+ "B19": {
+  "v": [
+   "F01b"
+  ],
+  "text": [
+   "date",
+   "JUNE 7, 2021 · N.D. CALIFORNIA"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep002-b20.mp4"
+  ]
+ },
+ "B21": {
+  "v": [
+   "D02c"
+  ],
+  "text": [
+   "quote",
+   "Following the money remains one of the most basic, yet powerful tools we have.",
+   "DAG Lisa Monaco"
+  ]
+ },
+ "B22": {
+  "v": [
+   "r:renders/remotion/ep002-b22.mp4"
+  ]
+ },
+ "B23": {
+  "v": [
+   "D03b"
+  ]
+ },
+ "B24": {
+  "v": [
+   "r:renders/remotion/ep002-b24.mp4"
+  ]
+ },
+ "B25": {
+  "v": [
+   "V01d"
+  ]
+ },
+ "B26": {
+  "v": [
+   "r:renders/remotion/ep002-b26.mp4"
+  ]
+ },
+ "B27": {
+  "v": [
+   "D01c"
+  ]
+ },
+ "B28": {
+  "v": [
+   "r:renders/remotion/ep002-b28.mp4"
+  ]
+ },
+ "B29": {
+  "v": [
+   "D02d"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep002-b30.mp4"
   ]
  }
 }

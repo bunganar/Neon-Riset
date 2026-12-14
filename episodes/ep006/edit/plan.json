@@ -39,11 +39,7 @@
  },
  "B6": {
   "v": [
-   "V01a"
-  ],
-  "text": [
-   "date",
-   "FEBRUARY 20, 2024 · OPERATION CRONOS"
+   "D02a"
   ]
  },
  "B7": {
@@ -53,7 +49,7 @@
  },
  "B8": {
   "v": [
-   "D02a"
+   "V01a"
   ]
  },
  "B9": {
@@ -67,8 +63,8 @@
   ],
   "text": [
    "lower",
-   "DOJ / Treasury / UK / Australia",
-   "Coordinated Sanctions"
+   "Early Arrests",
+   "Vasiliev & Astamirov"
   ]
  },
  "B11": {
@@ -78,12 +74,124 @@
  },
  "B12": {
   "v": [
-   "r:renders/remotion/ep006-b12.mp4"
+   "D01b"
   ]
  },
  "B13": {
   "v": [
+   "r:renders/remotion/ep006-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "V01b"
+  ],
+  "text": [
+   "date",
+   "FEBRUARY 20, 2024 · OPERATION CRONOS"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep006-b15.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "D02b"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep006-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "F02b"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep006-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
    "F01b"
+  ],
+  "text": [
+   "lower",
+   "DOJ / Treasury OFAC / UK / Australia",
+   "Sanctions"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep006-b21.mp4"
+  ],
+  "text": [
+   "quote",
+   "An indictment is merely an allegation.",
+   "U.S. Department of Justice"
+  ]
+ },
+ "B22": {
+  "v": [
+   "V01c"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep006-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "D01c"
+  ],
+  "text": [
+   "lower",
+   "May 2025",
+   "LockBit Panel Breach"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep006-b25.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "F02c"
+  ],
+  "text": [
+   "date",
+   "2025–2026 · THE HYDRA EFFECT"
+  ]
+ },
+ "B27": {
+  "v": [
+   "F01c"
+  ],
+  "text": [
+   "lower",
+   "Defense & Enforcement Lessons"
+  ]
+ },
+ "B28": {
+  "v": [
+   "r:renders/remotion/ep006-b28.mp4"
+  ]
+ },
+ "B29": {
+  "v": [
+   "D02c"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep006-b30.mp4"
   ]
  }
 }

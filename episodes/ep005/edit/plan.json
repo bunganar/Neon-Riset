@@ -28,7 +28,8 @@
   ],
   "text": [
    "lower",
-   "Tor Hidden Services & Bitcoin"
+   "Tor Hidden Services & Bitcoin",
+   "2011"
   ]
  },
  "B5": {
@@ -38,11 +39,7 @@
  },
  "B6": {
   "v": [
-   "V02a"
-  ],
-  "text": [
-   "date",
-   "OCTOBER 2013 · TAKEDOWN"
+   "V01b"
   ]
  },
  "B7": {
@@ -52,12 +49,130 @@
  },
  "B8": {
   "v": [
-   "r:renders/remotion/ep005-b8.mp4"
+   "F01b"
+  ],
+  "text": [
+   "lower",
+   "Federal Investigation",
+   "SDNY & FBI"
   ]
  },
  "B9": {
   "v": [
-   "F01b"
+   "r:renders/remotion/ep005-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "V02a"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep005-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "V01c"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep005-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "V02b"
+  ],
+  "text": [
+   "date",
+   "OCTOBER 1, 2013 · ARREST"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep005-b15.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "F01c"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep005-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "V02c"
+  ],
+  "text": [
+   "lower",
+   "U.S. District Court",
+   "SDNY, February 2015"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep005-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "V02d"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep005-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "F01d"
+  ],
+  "text": [
+   "lower",
+   "Follow-On Blockchain Seizures",
+   "2020–2021"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep005-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "V01d"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep005-b25.mp4"
+  ],
+  "text": [
+   "quote",
+   "Full and unconditional pardon",
+   "DOJ Office of the Pardon Attorney, Jan 21, 2025"
+  ]
+ },
+ "B26": {
+  "v": [
+   "V02e"
+  ],
+  "text": [
+   "date",
+   "JANUARY 21, 2025 · EXECUTIVE CLEMENCY"
+  ]
+ },
+ "B27": {
+  "v": [
+   "F01e"
   ],
   "text": [
    "lower",
@@ -65,9 +180,19 @@
    "Modern Darknet Enforcement"
   ]
  },
- "B10": {
+ "B28": {
   "v": [
-   "r:renders/remotion/ep005-b10.mp4"
+   "r:renders/remotion/ep005-b28.mp4"
+  ]
+ },
+ "B29": {
+  "v": [
+   "V01e"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep005-b30.mp4"
   ]
  }
 }

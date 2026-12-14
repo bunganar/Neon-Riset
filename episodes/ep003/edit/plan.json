@@ -39,12 +39,12 @@
  },
  "B6": {
   "v": [
-   "D01b"
+   "D03a"
   ],
   "text": [
    "lower",
-   "A.P. Moller-Maersk",
-   "$250–300M Loss"
+   "Flat Corporate Networks",
+   "Zero Segmentation"
   ]
  },
  "B7": {
@@ -54,21 +54,22 @@
  },
  "B8": {
   "v": [
-   "D03a"
+   "D01b"
   ]
  },
  "B9": {
   "v": [
-   "J01a"
-  ],
-  "text": [
-   "date",
-   "OCTOBER 19, 2020 · DOJ INDICTMENT"
+   "r:renders/remotion/ep003-b9.mp4"
   ]
  },
  "B10": {
   "v": [
-   "r:renders/remotion/ep003-b10.mp4"
+   "D02b"
+  ],
+  "text": [
+   "lower",
+   "Random Installation Key",
+   "Decryption Impossible"
   ]
  },
  "B11": {
@@ -78,12 +79,138 @@
  },
  "B12": {
   "v": [
-   "r:renders/remotion/ep003-b12.mp4"
+   "D01c"
+  ],
+  "text": [
+   "lower",
+   "76 Port Terminals Disrupted Worldwide"
   ]
  },
  "B13": {
   "v": [
+   "r:renders/remotion/ep003-b13.mp4"
+  ],
+  "text": [
+   "quote",
+   "A.P. Moller-Maersk suffered $250M–$300M in losses",
+   "LRQA Analysis"
+  ]
+ },
+ "B14": {
+  "v": [
+   "D03b"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep003-b15.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "D02c"
+  ],
+  "text": [
+   "lower",
+   "One Offline Domain Controller in Ghana"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep003-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "D01d"
+  ],
+  "text": [
+   "lower",
+   "Jim Hagemann Snabe",
+   "WEF Davos, Jan 2018"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep003-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "D03c"
+  ],
+  "text": [
+   "lower",
+   "White House Estimate",
+   "~$10 Billion Global Damage"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep003-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "D02d"
+  ],
+  "text": [
+   "lower",
+   "Mondelez",
+   "$100M Zurich Settlement (2022)"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep003-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "J01a"
+  ],
+  "text": [
+   "date",
+   "OCTOBER 19, 2020 · DOJ INDICTMENT"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep003-b25.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "J01b"
+  ],
+  "text": [
+   "lower",
+   "Merck v. ACE American Insurance",
+   "$1.4B Dispute"
+  ]
+ },
+ "B27": {
+  "v": [
+   "r:renders/remotion/ep003-b27.mp4"
+  ]
+ },
+ "B28": {
+  "v": [
    "V01a"
+  ],
+  "text": [
+   "lower",
+   "Global Rewriting of Cyber-War Clauses"
+  ]
+ },
+ "B29": {
+  "v": [
+   "r:renders/remotion/ep003-b29.mp4"
+  ]
+ },
+ "B30": {
+  "v": [
+   "V01b"
   ]
  }
 }

@@ -5,7 +5,7 @@
   ],
   "text": [
    "date",
-   "DECEMBER 13, 2020"
+   "DECEMBER 13, 2020 · CISA ED 21-01"
   ]
  },
  "B2": {
@@ -28,8 +28,8 @@
   ],
   "text": [
    "lower",
-   "Spring 2020",
-   "Poisoned Orion Updates Distributed"
+   "SolarWinds Orion",
+   "~300,000 Customers"
   ]
  },
  "B5": {
@@ -40,10 +40,6 @@
  "B6": {
   "v": [
    "N01a"
-  ],
-  "text": [
-   "date",
-   "APRIL 15, 2021 · U.S. & UK ATTRIBUTION"
   ]
  },
  "B7": {
@@ -63,11 +59,7 @@
  },
  "B10": {
   "v": [
-   "V01a"
-  ],
-  "text": [
-   "date",
-   "NOVEMBER 20, 2025"
+   "D02b"
   ]
  },
  "B11": {
@@ -77,7 +69,109 @@
  },
  "B12": {
   "v": [
-   "D02b"
+   "D01c"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep008-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "F01a"
+  ],
+  "text": [
+   "lower",
+   "CISA · FBI · NSA · UK NCSC Joint Advisory"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep008-b15.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "D03a"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep008-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "V01a"
+  ],
+  "text": [
+   "date",
+   "OCTOBER 2023 · SEC CIVIL LAWSUIT"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep008-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "F01b"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep008-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "V01b"
+  ],
+  "text": [
+   "date",
+   "NOVEMBER 20, 2025 · DISMISSED WITH PREJUDICE"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep008-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "D02c"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep008-b25.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "D01d"
+  ]
+ },
+ "B27": {
+  "v": [
+   "r:renders/remotion/ep008-b27.mp4"
+  ]
+ },
+ "B28": {
+  "v": [
+   "N01b"
+  ]
+ },
+ "B29": {
+  "v": [
+   "D03b"
+  ]
+ },
+ "B30": {
+  "v": [
+   "r:renders/remotion/ep008-b30.mp4"
   ]
  }
 }

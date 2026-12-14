@@ -33,7 +33,7 @@ Official Archival & Visual Information Credits
 - Official Press Footage: U.S. Department of Justice (justice.gov). Additional commercial B-roll under Pexels License (pexels.com). Custom 3D visualizations by Theory Deep.
 
 Music (Kevin MacLeod, incompetech.com, CC BY 4.0)
-"Lightless Dawn", "Bump in the Night", "Heavy Heart"
+"Lightless Dawn", "Long Note Two", "Bump in the Night", "Echoes of Time", "Heavy Heart"
 
 Narration: AI-assisted voiceover generated with Chatterbox from the creator's own master voice reference.
 ```

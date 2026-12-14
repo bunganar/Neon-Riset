@@ -39,6 +39,10 @@
  "B6": {
   "v": [
    "A01a"
+  ],
+  "text": [
+   "lower",
+   "Four Windows Zero-Day Vulnerabilities"
   ]
  },
  "B7": {
@@ -48,8 +52,12 @@
  },
  "B8": {
   "v": [
-   "S01",
    "V01b"
+  ],
+  "text": [
+   "lower",
+   "Stolen Digital Certificates",
+   "Taiwan"
   ]
  },
  "B9": {
@@ -59,12 +67,127 @@
  },
  "B10": {
   "v": [
-   "r:renders/remotion/ep004-b10.mp4"
+   "A01b"
   ]
  },
  "B11": {
   "v": [
+   "r:renders/remotion/ep004-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "V01c"
+  ],
+  "text": [
+   "lower",
+   "Mechanical Resonance & Rotor Fatigue"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep004-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "A01c"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep004-b15.mp4"
+  ],
+  "text": [
+   "quote",
+   "A paradigm-shifting superworm bridging digital code and physical destruction",
+   "NATO CCDCOE"
+  ]
+ },
+ "B16": {
+  "v": [
+   "N01b"
+  ],
+  "text": [
+   "lower",
+   "June 17, 2010",
+   "VirusBlokAda, Belarus"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep004-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "N01c"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep004-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
+   "V01d"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep004-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "S01",
+   "V01e"
+  ],
+  "text": [
+   "lower",
+   "June 24, 2012",
+   "Built-In Expiration Date"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep004-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "A01d"
+  ]
+ },
+ "B25": {
+  "v": [
+   "r:renders/remotion/ep004-b25.mp4"
+  ]
+ },
+ "B26": {
+  "v": [
+   "N01d"
+  ]
+ },
+ "B27": {
+  "v": [
+   "r:renders/remotion/ep004-b27.mp4"
+  ]
+ },
+ "B28": {
+  "v": [
    "F01a"
+  ]
+ },
+ "B29": {
+  "v": [
+   "r:renders/remotion/ep004-b29.mp4"
+  ]
+ },
+ "B30": {
+  "v": [
+   "F01b"
   ]
  }
 }

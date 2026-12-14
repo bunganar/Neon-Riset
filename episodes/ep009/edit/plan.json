@@ -24,7 +24,7 @@
  },
  "B4": {
   "v": [
-   "V01a"
+   "D01b"
   ],
   "text": [
    "lower",
@@ -39,11 +39,7 @@
  },
  "B6": {
   "v": [
-   "D02a"
-  ],
-  "text": [
-   "date",
-   "MAY–JULY 2017 · 76 DAYS INSIDE"
+   "V01a"
   ]
  },
  "B7": {
@@ -53,26 +49,139 @@
  },
  "B8": {
   "v": [
-   "r:renders/remotion/ep009-b8.mp4"
+   "A01a"
+  ],
+  "text": [
+   "lower",
+   "Automated Consumer Interview System",
+   "ACIS"
   ]
  },
  "B9": {
   "v": [
+   "r:renders/remotion/ep009-b9.mp4"
+  ]
+ },
+ "B10": {
+  "v": [
+   "D02a"
+  ],
+  "text": [
+   "date",
+   "MAY–JULY 2017 · 76 DAYS INSIDE"
+  ]
+ },
+ "B11": {
+  "v": [
+   "r:renders/remotion/ep009-b11.mp4"
+  ]
+ },
+ "B12": {
+  "v": [
+   "D01c"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep009-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "D02b"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep009-b15.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "D01d"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep009-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "V01b"
+  ],
+  "text": [
+   "lower",
+   "August 2, 2017",
+   "Mandiant Forensics Retained"
+  ]
+ },
+ "B19": {
+  "v": [
+   "r:renders/remotion/ep009-b19.mp4"
+  ]
+ },
+ "B20": {
+  "v": [
    "F01a"
+  ],
+  "text": [
+   "date",
+   "DECEMBER 10, 2018 · HOUSE REPORT"
+  ]
+ },
+ "B21": {
+  "v": [
+   "r:renders/remotion/ep009-b21.mp4"
+  ]
+ },
+ "B22": {
+  "v": [
+   "F01b"
+  ]
+ },
+ "B23": {
+  "v": [
+   "r:renders/remotion/ep009-b23.mp4"
+  ]
+ },
+ "B24": {
+  "v": [
+   "F01c"
   ],
   "text": [
    "date",
    "FEBRUARY 10, 2020 · DOJ INDICTMENT"
   ]
  },
- "B10": {
+ "B25": {
   "v": [
-   "r:renders/remotion/ep009-b10.mp4"
+   "r:renders/remotion/ep009-b25.mp4"
   ]
  },
- "B11": {
+ "B26": {
   "v": [
-   "A01a"
+   "D02c"
+  ]
+ },
+ "B27": {
+  "v": [
+   "r:renders/remotion/ep009-b27.mp4"
+  ]
+ },
+ "B28": {
+  "v": [
+   "A01b"
+  ]
+ },
+ "B29": {
+  "v": [
+   "r:renders/remotion/ep009-b29.mp4"
+  ]
+ },
+ "B30": {
+  "v": [
+   "A01c"
   ]
  }
 }
