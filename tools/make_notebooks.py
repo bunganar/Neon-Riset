@@ -20,6 +20,7 @@ def versions():
     return v
 
 def fail(stage, err=""):
+    print(f"\n=== ERROR ({CUR['ep']} / {stage}) ===\n{err[-2000:]}\n", flush=True)
     smi = subprocess.run("nvidia-smi", shell=True, capture_output=True, text=True).stdout or "nvidia-smi: no GPU (CPU runtime)"
     (LOGS / "colab_error.md").write_text(
         f"# Colab error\n\n- time: {datetime.datetime.now().isoformat(timespec='seconds')}\n- notebook: {NOTEBOOK}\n"
@@ -43,14 +44,20 @@ def status(ep, text):
                   + f"\n- {datetime.datetime.now().isoformat(timespec='seconds')} {text}\n", encoding="utf-8")
 
 try:
+    if not (R / "code/code.zip").exists():
+        drive.mount("/content/drive", force_remount=True)
     if not (R / "code/code.zip").exists(): fail("start", f"Missing: {R / 'code/code.zip'}")
     shutil.rmtree(WORK, ignore_errors=True); WORK.mkdir(parents=True)
-    zipfile.ZipFile(R / "code/code.zip").extractall(WORK)
+    try:
+        zipfile.ZipFile(R / "code/code.zip").extractall(WORK)
+    except Exception:
+        drive.mount("/content/drive", force_remount=True)
+        zipfile.ZipFile(R / "code/code.zip").extractall(WORK)
     # every episode's text (script, tts.txt, seo.md, sources.md, edit/*.json ...) from the code snapshot -> Drive
     for f in (WORK / "episodes").rglob("*"):
         dst = R / "episodes" / f.relative_to(WORK / "episodes")
         if f.is_file() and not (f.name == "STATUS.md" and dst.exists()):   # Drive STATUS.md keeps the Colab lines
-            dst.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(f, dst)
+            dst.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(f, dst)
     ALL = sorted(p.name for p in (WORK / "episodes").iterdir() if re.fullmatch(r"ep\d{3}", p.name))
 except SystemExit: raise
 except Exception: fail("start", traceback.format_exc())
